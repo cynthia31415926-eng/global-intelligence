@@ -225,82 +225,82 @@
 <script>
 const DATA = [
   // AI
-  {id:1,ind:"ai",type:"product",aud:"toB",title:"腾讯混元发布 3D 大模型 Hy3D 3.6",src:"搜狐科技",time:"11-29",hot:86,
+  {id:1,ind:"ai",type:"product",aud:"toB",title:"腾讯发布 AI 原生语音助手 Chatterfly",src:"观点网",time:"11-30",hot:88,
+    desc:"腾讯发布 AI 原生语音助手 Chatterfly，语音交互与智能体能力再升级，AI 助手进入语音原生时代。",
+    tags:["腾讯","Chatterfly","语音助手"],url:"https://www.guandian.hk/article/20261129/10081565.html"},
+  {id:2,ind:"ai",type:"product",aud:"toB",title:"新一代「文鳐」海洋原生多模态大模型发布",src:"科学网",time:"11-29",hot:80,
+    desc:"新一代「文鳐」海洋原生多模态大模型发布，面向海洋观测、预报与航运的多模态能力升级。",
+    tags:["文鳐","多模态","海洋"],url:"https://news.sciencenet.cn/htmlnews/2026/11/575545.shtm"},
+  {id:3,ind:"ai",type:"product",aud:"toB",title:"腾讯混元发布 3D 大模型 Hy3D 3.6",src:"搜狐科技",time:"11-29",hot:76,
     desc:"腾讯混元发布最新一代 3D 大模型 Hy3D 3.6，3D 内容生成能力再升级，赋能游戏、影视与工业设计。",
-    tags:["腾讯混元","Hy3D","3D大模型"],url:"https://www.sohu.com/a/1107339625_114986"},
-  {id:2,ind:"ai",type:"research",aud:"toB",title:"11 月大模型集体上新，竞争从「更聪明」转向落地",src:"搜狐科技",time:"11-29",hot:76,
-    desc:"11 月大模型集体上新，行业竞争从「我更聪明」转向场景落地与商业闭环。",
-    tags:["大模型","集体上新","落地"],url:"https://www.sohu.com/a/1107663800_123070628"},
-  {id:3,ind:"ai",type:"product",aud:"toB",title:"美团开源 LongCat-2.5 模型，原生支持多模态",src:"AI 日报",time:"11-27",hot:74,
-    desc:"美团开源 LongCat-2.5 大模型，原生支持多模态，企业级多模态应用门槛进一步降低。",
-    tags:["美团","LongCat-2.5","多模态"],url:"https://cn.ai123.com/news/19391"},
-  {id:4,ind:"ai",type:"policy",aud:"toG",title:"广东 12 部门印发《促进词元经济高质量发展行动计划（2026—2027）》",src:"广东省政务和数据管理局",time:"11-20",hot:78,
+    tags:["腾讯混元","Hy3D","3D"],url:"https://www.sohu.com/a/1107339625_114986"},
+  {id:4,ind:"ai",type:"policy",aud:"toG",title:"广东 12 部门印发《促进词元经济高质量发展行动计划（2026—2027）》",src:"广东省政务和数据管理局",time:"11-20",hot:76,
     desc:"广东 12 部门联合印发词元经济高质量发展行动计划，AI 词元经济进入全链条系统化发展。",
     tags:["词元经济","行动计划"],url:"https://zfsg.gd.gov.cn/zwgk/gggs/content/post_4982697.html"},
   // 新能源车
-  {id:5,ind:"nev",type:"market",aud:"toB",title:"新能源车出口狂飙 136.7%，锂电链 2026 销量上修至 1876 万辆",src:"中财网",time:"11-24",hot:74,
+  {id:5,ind:"nev",type:"market",aud:"toB",title:"乘联分会：11 月 1-22 日乘用车零售 98.4 万辆，同比降 25%",src:"乘联分会 / 钢之家",time:"11-25",hot:72,
+    desc:"乘联分会数据显示 11 月 1-22 日全国乘用车零售 98.4 万辆，同比降 25%，年末冲量压力显现。",
+    tags:["零售","98.4万辆","-25%"],url:"https://news.steelhome.com/2026/11/25/n4800629.html"},
+  {id:6,ind:"nev",type:"market",aud:"toB",title:"新能源车出口狂飙 136.7%，锂电链 2026 销量上修至 1876 万辆",src:"中财网",time:"11-24",hot:72,
     desc:"新能源车出口同比狂飙 136.7%，锂电产业链 2026 年销量预期上修至 1876 万辆，出海景气度高。",
     tags:["出口","136.7%","1876万辆"],url:"https://futures.cfi.cn/p20261124000200.html"},
-  {id:6,ind:"nev",type:"market",aud:"toB",title:"中信建投：10 月新能源产销回暖，看好 26 年锂电超预期",src:"新浪财经 / 中信建投",time:"11-25",hot:70,
+  {id:7,ind:"nev",type:"market",aud:"toB",title:"中信建投：10 月新能源产销回暖，看好 26 年锂电超预期",src:"新浪财经 / 中信建投",time:"11-25",hot:68,
     desc:"中信建投跟踪显示 10 月新能源车产销延续回暖，继续看好 2026 年锂电产业链超预期。",
     tags:["产销回暖","锂电","26年"],url:"http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/industry/rptid/848805008860/index.phtml"},
-  {id:7,ind:"nev",type:"market",aud:"toB",title:"乘联分会：10 月动力电池装机量 82.4GWh，同比 +22.3%",src:"moomoo / 乘联分会",time:"11-23",hot:68,
-    desc:"乘联分会数据显示 10 月新能源汽车动力电池装机量 82.4GWh，同比增长 22.3%，产业链景气向上。",
-    tags:["装机量","82.4GWh"],url:"https://www.moomooapp.com/hant/news/post/1005321612"},
   // 脑机接口
-  {id:8,ind:"bci",type:"product",aud:"toB",title:"马斯克脑机接口上市在即，意念玩《GTA 6》已成真",src:"36氪",time:"11-28",hot:84,
+  {id:8,ind:"bci",type:"product",aud:"toB",title:"马斯克脑机接口上市在即，意念玩《GTA 6》已成真",src:"36氪",time:"11-28",hot:82,
     desc:"马斯克脑机接口上市在即，关键临床试验获批，意念操控玩《GTA 6》已成真。",
     tags:["马斯克","上市","GTA6"],url:"https://www.36kr.com/p/4086411482229124"},
-  {id:9,ind:"bci",type:"research",aud:"toG",title:"疗效、支付与服务——脑机接口闯关商业化观察",src:"中国金融信息网",time:"11-27",hot:74,
+  {id:9,ind:"bci",type:"research",aud:"toG",title:"疗效、支付与服务——脑机接口闯关商业化观察",src:"中国金融信息网",time:"11-27",hot:72,
     desc:"脑机接口商业化需闯过疗效、支付与服务三关，产业落地路径逐步清晰。",
     tags:["商业化","疗效","支付"],url:"https://www.cnfin.com/gs-lb/detail/20261127/4501094_1.html"},
-  {id:10,ind:"bci",type:"research",aud:"toG",title:"脑机接口「接入」人类生活，到哪步了？",src:"环球网 / 腾讯",time:"11-28",hot:70,
+  {id:10,ind:"bci",type:"research",aud:"toG",title:"脑机接口「接入」人类生活，到哪步了？",src:"环球网 / 腾讯",time:"11-28",hot:68,
     desc:"脑机接口「接入」人类生活的进展盘点，从医疗康复到消费交互的多场景落地。",
     tags:["接入生活","多场景"],url:"https://news.qq.com/rain/a/20261128A04XZJ00"},
   // 商业航天
-  {id:11,ind:"aero",type:"market",aud:"toB",title:"订单牵引火箭迭代，穿越者发布 30 次商业载人发射采购",src:"今日头条",time:"11-27",hot:84,
+  {id:11,ind:"aero",type:"market",aud:"toB",title:"第二届商业载人航天船箭技术对接大会召开",src:"钛媒体",time:"11-29",hot:72,
+    desc:"第二届商业载人航天船箭技术对接大会召开，船箭协同迈向工程落地，产业生态加速成形。",
+    tags:["商业载人","船箭协同"],url:"https://www.taibo.cn/p/99949"},
+  {id:12,ind:"aero",type:"market",aud:"toB",title:"订单牵引火箭迭代，穿越者发布 30 次商业载人发射采购",src:"今日头条",time:"11-27",hot:80,
     desc:"穿越者发布 30 次商业载人发射采购，订单牵引火箭迭代，商业载人航天商业化提速。",
     tags:["30次","商业载人"],url:"https://www.toutiao.com/article/7712754886877692435/"},
-  {id:12,ind:"aero",type:"product",aud:"toG",title:"长八甲火箭成功发射卫星互联网低轨 30 组卫星",src:"国务院国资委",time:"11-27",hot:78,
-    desc:"长征八号甲运载火箭成功发射卫星互联网低轨 30 组卫星，卫星互联网组网再提速。",
-    tags:["长八甲","低轨30组"],url:"http://www.sasac.gov.cn/n2588025/n2588124/c36253214/content.html"},
   // 智能船舶
-  {id:13,ind:"ship",type:"market",aud:"toB",title:"韩国投入 4640 亿韩元部署无人船，目标 2032 年",src:"East Asia Brief",time:"11-28",hot:68,
+  {id:13,ind:"ship",type:"market",aud:"toB",title:"水面智能驾驶公司获数千万融资，加速近海无人作业平台落地",src:"36氪",time:"11-29",hot:72,
+    desc:"水面智能驾驶公司获数千万融资，加速近海无人作业平台落地，无人船商业化提速。",
+    tags:["水面智能驾驶","融资","无人船"],url:"https://eu.36kr.com/zh/p/4081887385817988"},
+  {id:14,ind:"ship",type:"market",aud:"toB",title:"韩国投入 4640 亿韩元部署无人船，目标 2032 年",src:"East Asia Brief",time:"11-28",hot:66,
     desc:"韩国投入 4640 亿韩元部署无人船，目标 2032 年规模化应用，全球无人船竞争加剧。",
     tags:["韩国","无人船","4640亿"],url:"https://eastasiabrief.com/shipbuilding/korea-directs-464-billion-won-deploy-uncrewed-ships-2032-1830"},
-  {id:14,ind:"ship",type:"product",aud:"toB",title:"外媒：广州造智能船舶舰队驶向世界（APEC）",src:"国际在线",time:"11-25",hot:70,
-    desc:"广州造智能船舶舰队亮相 APEC、驶向世界，广州船舶制造与国际市场对接提速。",
-    tags:["广州造","智能船舶","APEC"],url:"https://news.cri.cn/20261125/2c2dc115-4579-4d7c-a370-3312f9392441.html"},
   // 低空经济
-  {id:15,ind:"low",type:"tender",aud:"toG",title:"琶洲港澳码头低空科技公园 EPC 设计施工总承包中标候选人公示",src:"广州公共资源交易中心",time:"11-27",hot:76,
+  {id:15,ind:"low",type:"tender",aud:"toG",title:"琶洲港澳码头低空科技公园 EPC 设计施工总承包中标候选人公示",src:"广州公共资源交易中心",time:"11-27",hot:74,
     desc:"琶洲港澳码头低空科技公园 EPC 设计施工总承包中标候选人公示，低空文旅基建加速落地。",
     tags:["琶洲","低空公园","EPC"],url:"https://htqd.gzggzy.cn/jyfw/002001/002001001/20261127/199cf0ab-ecb2-481b-875b-fe4e1a228eb9.html"},
-  {id:16,ind:"low",type:"market",aud:"toB",title:"小鹏汇天飞行汽车制造公司增资至 17 亿，增幅约 89%",src:"搜狐汽车",time:"11-26",hot:78,
+  {id:16,ind:"low",type:"market",aud:"toB",title:"小鹏汇天飞行汽车制造公司增资至 17 亿，增幅约 89%",src:"搜狐汽车",time:"11-26",hot:76,
     desc:"小鹏汇天旗下飞行汽车制造公司增资至 17 亿元、增幅约 89%，eVTOL 量产与商业化提速。",
     tags:["小鹏汇天","增资","17亿"],url:"https://www.sohu.com/a/1106684047_122014422"},
-  {id:17,ind:"low",type:"market",aud:"toG",title:"兴业银行广州分行：打造金融引擎激活「空天动力」",src:"广州日报",time:"11-26",hot:64,
+  {id:17,ind:"low",type:"market",aud:"toG",title:"兴业银行广州分行：打造金融引擎激活「空天动力」",src:"广州日报",time:"11-26",hot:62,
     desc:"兴业银行广州分行打造金融引擎激活「空天动力」，金融赋能空天与低空产业发展。",
     tags:["金融赋能","空天动力","广州"],url:"https://huacheng.gz-cmc.com/pages/2026/11/26/ba44dc42cbeb40c899cad9189405eef2.html"},
   // GitHub 热门
-  {id:18,ind:"gh",type:"github",aud:"toB",title:"GitHub 热榜连续八天没换人，头部项目固化",src:"掘金 / GitHub",time:"11-28",hot:68,stars:"—",
+  {id:18,ind:"gh",type:"github",aud:"toB",title:"GitHub 日报（11-30）：BugHunter 10 日连续首位",src:"Qiita / GitHub",time:"11-30",hot:68,stars:"—",
+    desc:"GitHub 日报显示 BugHunter 连续 10 日位居首位，常驻热榜项目全员续投。",
+    tags:["BugHunter","10日","日报"],url:"https://qiita.com/Git_Dayori/items/5b71a1444f6309e83729"},
+  {id:19,ind:"gh",type:"github",aud:"toB",title:"GitHub 热榜连续八天没换人，头部项目固化",src:"掘金 / GitHub",time:"11-28",hot:66,stars:"—",
     desc:"GitHub 热榜连续八天未换人，头部项目高度固化，新晋项目突围难度加大。",
     tags:["热榜","八天","固化"],url:"https://juejin.cn/post/7712980904230780963"},
-  {id:19,ind:"gh",type:"github",aud:"toB",title:"GitHub 日榜趋势速报（11-28）",src:"掘金 / GitHub Trending",time:"11-28",hot:66,stars:"—",
-    desc:"GitHub 日榜趋势集中在 AI Agent、开源模型与开发者工具。",
-    tags:["Trending","Agent"],url:"https://juejin.cn/post/7712766184890597385"},
   {id:20,ind:"gh",type:"github",aud:"toB",title:"github-hot-hub：GitHub 热门仓库每小时归档",src:"GitHub",time:"长期",hot:64,stars:"—",
     desc:"每小时更新、按天归档 GitHub 热门仓库，适合 To B 团队持续追踪开源热点。",
     tags:["归档","追踪"],url:"https://github.com/SnailDev/github-hot-hub"},
 ];
 const POLICY = [
-  {t:"「十五五」广东全域智算规模力争达 4000 EFlops",src:"广东省政府",time:"11-27",tag:"AI",url:"https://www.gd.gov.cn/gdywdt/bmdt/content/post_4985774.html"},
+  {t:"「十五五」广东全域智算规模力争达 4000 EFlops",src:"央广网 / 广东省政府",time:"11-29",tag:"AI",url:"https://finance.cnr.cn/ycbd/20261129/t20261129_527886850.shtml"},
   {t:"《广东省算力发展「十五五」规划》印发",src:"广东省发改委",time:"11-26",tag:"AI",url:"https://www.gd.gov.cn/gdywdt/zwzt/rgznjqr/zcwj/content/post_4985489.html"},
   {t:"广东 12 部门印发《促进词元经济高质量发展行动计划（2026—2027）》",src:"广东省政务和数据管理局",time:"11-20",tag:"AI",url:"https://zfsg.gd.gov.cn/zwgk/gggs/content/post_4982697.html"},
   {t:"广州「十五五」规划：打造全球领先空天强市",src:"广州市政府",time:"11-13",tag:"空天",url:"https://www.gz.gov.cn/gzzcwjk/gzdata/content/mpost_10833638.html"},
 ];
 const TENDER = [
+  {t:"广州供电局高危场景施工作业态势感知及智能验收关键技术研究中标公示",src:"南方电网招投标",time:"11-29",amount:"中标公示",url:"http://cxwt.sc.csg.cn/zbhxrgs/1200452014.jhtml"},
   {t:"琶洲港澳码头低空科技公园 EPC 设计施工总承包中标候选人公示",src:"广州公共资源交易中心",time:"11-27",amount:"中标公示",url:"https://htqd.gzggzy.cn/jyfw/002001/002001001/20261127/199cf0ab-ecb2-481b-875b-fe4e1a228eb9.html"},
-  {t:"广州北部增长极花都城乡现代商贸消费基础设施建设项目业务承揽服务",src:"广州群生招标",time:"11-28",amount:"招标公告",url:"http://www.gzqunsheng.com/info2-detail.php?InfoId=31523"},
   {t:"广州珠江 450 客位纯电动游船建造项目招标",src:"安天 e 采 / 广州公共资源交易中心",time:"11-27",amount:"招标公告",url:"https://www.xinecai.com/markerswebnotice/732371303565753295.html"},
   {t:"黄埔老港海关缉私分局办公楼消防加压系统改造项目",src:"中国政府采购网",time:"11-25",amount:"竞争性磋商",url:"http://www.ccgp.gov.cn/cggg/zygg/jzxcs/202611/t20261125_27752047.htm"},
   {t:"广重集团工艺设备技术改造项目设备基础工程设计施工总承包",src:"我的钢铁网 / 广重集团",time:"11-24",amount:"招标公告",url:"https://gc.mysteel.com/zc/detail.html?id=YTQzNTM4MjM="},
@@ -361,9 +361,9 @@ function renderFeed(){
   const hero=`
     <div class="hero">
       <span class="kicker">● 今日头条 · AI</span>
-      <h1>腾讯混元发布 3D 大模型 Hy3D 3.6</h1>
-      <div class="lead">腾讯混元发布最新一代 3D 大模型 Hy3D 3.6，3D 内容生成能力再升级。</div>
-      <div class="hmeta"><span><b>来源</b> 搜狐科技</span><span><b>关注度</b> 86</span><span><b>时效</b> 今日</span></div>
+      <h1>腾讯发布 AI 原生语音助手 Chatterfly</h1>
+      <div class="lead">腾讯发布 AI 原生语音助手 Chatterfly，语音交互与智能体能力再升级。</div>
+      <div class="hmeta"><span><b>来源</b> 观点网</span><span><b>关注度</b> 88</span><span><b>时效</b> 今日</span></div>
     </div>
     <div class="stats">
       <div class="stat c1"><div class="k">今日资讯</div><div class="v">${DATA.length}</div><div class="d">近3天 · 7大行业</div></div>
