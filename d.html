@@ -376,87 +376,87 @@
 /* ================= data ================= */
 const DATA = [
   // AI
-  {id:1,ind:"ai",type:"policy",aud:"toG",title:"多地竞速发展词元经济",src:"中国经济导报",time:"12-01",hot:78,
-    desc:"多地竞速发展词元经济，AI 词元交易与要素市场化成为区域数字竞争新焦点。",
-    tags:["词元经济","多地竞速"],url:"https://www.ceh.com.cn/epaper/uniflows/html/2026/12/01/04/04_65.htm"},
-  {id:2,ind:"ai",type:"product",aud:"toB",title:"新一代「文鳐」海洋原生多模态大模型发布",src:"北京市科委 / 科学网",time:"11-30",hot:80,
-    desc:"新一代「文鳐」海洋原生多模态大模型发布，面向海洋观测、预报与航运的多模态能力升级。",
-    tags:["文鳐","多模态","海洋"],url:"https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/202611/t20261130_266516.html"},
-  {id:3,ind:"ai",type:"product",aud:"toB",title:"腾讯发布 AI 原生语音助手 Chatterfly",src:"观点网",time:"11-30",hot:82,
+  {id:1,ind:"ai",type:"policy",aud:"toG",title:"广东「词元经济 20 条」落地：实施六大行动、建设新型词元工厂",src:"21 财经 / 广东省",time:"12-01",hot:82,
+    desc:"广东「词元经济 20 条」落地，实施六大行动、建设新型词元工厂，词元经济进入系统化推进阶段。",
+    tags:["词元经济","20条","六大行动"],url:"https://zfsg.gd.gov.cn/xxfb/mtbd/content/post_4988219.html"},
+  {id:2,ind:"ai",type:"policy",aud:"toG",title:"天河「AI 创新十条」正式上线",src:"广州市天河区政府",time:"12-01",hot:78,
+    desc:"广州天河区「AI 创新十条」正式上线，聚焦 AI 企业与场景落地，释放区域 AI 政策红利。",
+    tags:["天河","AI创新十条","广州"],url:"http://www.thnet.gov.cn/zjth/tzth/tzdt/content/post_11129986.html"},
+  {id:3,ind:"ai",type:"product",aud:"toB",title:"亚马逊开源 Ergo 与 Trainium3SR，GPT-6 Cyber 上 Bedrock",src:"AI 日报",time:"12-02",hot:74,
+    desc:"亚马逊开源模型 Ergo 与 Trainium3SR 芯片，OpenAI GPT-6 Cyber 上架 Bedrock，算力与模型生态竞速。",
+    tags:["亚马逊","Ergo","Trainium3SR"],url:"https://lcz.me/topic/3441"},
+  {id:4,ind:"ai",type:"product",aud:"toB",title:"腾讯发布 AI 原生语音助手 Chatterfly",src:"观点网",time:"11-30",hot:76,
     desc:"腾讯发布 AI 原生语音助手 Chatterfly，语音交互与智能体能力再升级，AI 助手进入语音原生时代。",
     tags:["腾讯","Chatterfly","语音"],url:"https://www.guandian.hk/article/20261129/10081565.html"},
-  {id:4,ind:"ai",type:"policy",aud:"toG",title:"广东 12 部门印发《促进词元经济高质量发展行动计划（2026—2027）》",src:"广东省政务和数据管理局",time:"11-20",hot:74,
-    desc:"广东 12 部门联合印发词元经济高质量发展行动计划，AI 词元经济进入全链条系统化发展。",
-    tags:["词元经济","行动计划"],url:"https://zfsg.gd.gov.cn/zwgk/gggs/content/post_4982697.html"},
   // 新能源车
-  {id:5,ind:"nev",type:"market",aud:"toB",title:"2026 新能源年度复盘与 2027 展望",src:"搜狐 / 报告",time:"11-30",hot:72,
+  {id:5,ind:"nev",type:"market",aud:"toB",title:"锂电底部渐明，出口、重卡双轮驱动拐点将至",src:"中财网",time:"12-01",hot:74,
+    desc:"锂电产业链底部渐明，出口与重卡双轮驱动，行业拐点将至，机构关注盈利修复。",
+    tags:["锂电","出口重卡","拐点"],url:"https://wt.cfi.cn/p20261201001055.html"},
+  {id:6,ind:"nev",type:"market",aud:"toB",title:"新能源车企最新业绩披露",src:"东方财富",time:"12-01",hot:70,
+    desc:"多家新能源车企最新业绩披露，盈利能力与销量分化，行业进入结构性调整期。",
+    tags:["业绩","披露","分化"],url:"https://fund.eastmoney.com/a/202612013944464884.html"},
+  {id:7,ind:"nev",type:"market",aud:"toB",title:"2026 新能源年度复盘与 2027 展望",src:"搜狐 / 报告",time:"11-30",hot:68,
     desc:"2026 新能源年度复盘与 2027 展望发布，机构梳理全年增长主线与明年趋势。",
     tags:["年度复盘","2027展望"],url:"https://www.sohu.com/a/1107820290_122014422"},
-  {id:6,ind:"nev",type:"market",aud:"toB",title:"预测 2026 海外新能源车销量 461 万辆，同比 +2%",src:"国联证券",time:"11-30",hot:68,
-    desc:"机构预测 2026 年海外新能源车销量 461 万辆，同比增长约 2%，出海增速趋于平稳。",
-    tags:["海外销量","461万辆","+2%"],url:"https://www.glqh.com/u/cms/www/202511/26131852n9nz.pdf"},
-  {id:7,ind:"nev",type:"market",aud:"toB",title:"乘联分会：11 月 1-22 日乘用车零售 98.4 万辆，同比降 25%",src:"乘联分会 / 钢之家",time:"11-25",hot:66,
-    desc:"乘联分会数据显示 11 月 1-22 日全国乘用车零售 98.4 万辆，同比降 25%，年末冲量压力显现。",
-    tags:["零售","98.4万辆","-25%"],url:"https://news.steelhome.com/2026/11/25/n4800629.html"},
   // 脑机接口
-  {id:8,ind:"bci",type:"product",aud:"toG",title:"「北脑一号」人体累计安全运行近 20 万小时",src:"日本科技振兴机构 / 转载",time:"11-30",hot:82,
+  {id:8,ind:"bci",type:"research",aud:"toG",title:"长三角脑机接口的「临床元年」",src:"解放日报",time:"12-02",hot:78,
+    desc:"长三角脑机接口进入「临床元年」，临床转化与标准化推进提速，产业布局机会凸显。",
+    tags:["临床元年","长三角","标准化"],url:"https://m.jfdaily.com/staticsg/res/html/journal/detail.html?code=jfrb&date=2026-12-02&id=548898&page=09"},
+  {id:9,ind:"bci",type:"market",aud:"toB",title:"中邮证券：脑机接口迎重要临床进展及标准化推进",src:"中邮证券",time:"12-02",hot:72,
+    desc:"中邮证券指出脑机接口迎重要临床进展及标准化推进，行业布局机会凸显。",
+    tags:["临床进展","标准化","布局"],url:"https://www.163.com/dy/article/LD2GJ5790519D4UH.html"},
+  {id:10,ind:"bci",type:"product",aud:"toG",title:"「北脑一号」人体累计安全运行近 20 万小时",src:"日本科技振兴机构 / 转载",time:"11-30",hot:80,
     desc:"我国植入式脑机接口「北脑一号」人体累计安全运行时间近 20 万小时，长期可靠性获验证。",
-    tags:["北脑一号","20万小时","可靠性"],url:"https://spap.jst.go.jp/china/news/261104/topic_6_05.html"},
-  {id:9,ind:"bci",type:"product",aud:"toB",title:"马斯克脑机接口上市在即，意念玩《GTA 6》已成真",src:"36氪",time:"11-28",hot:78,
-    desc:"马斯克脑机接口上市在即，关键临床试验获批，意念操控玩《GTA 6》已成真。",
-    tags:["马斯克","上市","GTA6"],url:"https://www.36kr.com/p/4086411482229124"},
-  {id:10,ind:"bci",type:"research",aud:"toG",title:"疗效、支付与服务——脑机接口闯关商业化观察",src:"中国金融信息网",time:"11-27",hot:70,
-    desc:"脑机接口商业化需闯过疗效、支付与服务三关，产业落地路径逐步清晰。",
-    tags:["商业化","疗效","支付"],url:"https://www.cnfin.com/gs-lb/detail/20261127/4501094_1.html"},
+    tags:["北脑一号","20万小时"],url:"https://spap.jst.go.jp/china/news/261104/topic_6_05.html"},
   // 商业航天
-  {id:11,ind:"aero",type:"research",aud:"toB",title:"宇辰探索董事长：全复用超重型火箭是产业演进自然方向",src:"钛媒体",time:"11-30",hot:70,
+  {id:11,ind:"aero",type:"product",aud:"toG",title:"「广州造」火箭完成海上首秀",src:"广州日报",time:"12-02",hot:86,
+    desc:"「广州造」运载火箭完成海上发射首秀，广州商业航天实现从陆到海的新跨越。",
+    tags:["广州造","火箭","海上首秀"],url:"https://gzdaily.dayoo.com/h5/html5/2026-12/02/content_877_918481.htm"},
+  {id:12,ind:"aero",type:"research",aud:"toB",title:"宇辰探索董事长：全复用超重型火箭是产业演进自然方向",src:"钛媒体",time:"11-30",hot:68,
     desc:"宇辰探索董事长沈伟表示，全复用超重型火箭是商业航天产业演进自然长出的方向。",
     tags:["全复用","超重型火箭"],url:"https://www.taibo.cn/p/99961"},
-  {id:12,ind:"aero",type:"market",aud:"toB",title:"订单牵引火箭迭代，穿越者发布 30 次商业载人发射采购",src:"今日头条",time:"11-27",hot:76,
-    desc:"穿越者发布 30 次商业载人发射采购，订单牵引火箭迭代，商业载人航天商业化提速。",
-    tags:["30次","商业载人"],url:"https://www.toutiao.com/article/7712754886877692435/"},
   // 智能船舶
-  {id:13,ind:"ship",type:"research",aud:"toB",title:"技术「定」住风浪，创新「钻」入深蓝",src:"江西日报",time:"11-30",hot:66,
-    desc:"海洋工程与船舶技术持续创新，向深蓝要空间，海洋装备与智能航运协同推进。",
-    tags:["海洋工程","深蓝","创新"],url:"https://jxrb.jxwmw.cn/system/2026/11/30/031303250.shtml"},
-  {id:14,ind:"ship",type:"market",aud:"toB",title:"水面智能驾驶公司获数千万融资，加速近海无人作业平台落地",src:"36氪",time:"11-29",hot:70,
+  {id:13,ind:"ship",type:"product",aud:"toB",title:"千艘电船向绿远航，时代电船「船—岸—云」赋能水运低碳转型",src:"中国交通报",time:"12-01",hot:74,
+    desc:"时代电船以「船—岸—云」一体化赋能千艘电动船，水运绿色低碳转型提速。",
+    tags:["电动船","船岸云","低碳"],url:"https://www.zgjtb.com/2026-12/01/content_546887.html"},
+  {id:14,ind:"ship",type:"market",aud:"toB",title:"水面智能驾驶公司获数千万融资，加速近海无人作业平台落地",src:"36氪",time:"11-29",hot:68,
     desc:"水面智能驾驶公司获数千万融资，加速近海无人作业平台落地，无人船商业化提速。",
     tags:["水面智能驾驶","融资","无人船"],url:"https://eu.36kr.com/zh/p/4081887385817988"},
   // 低空经济
-  {id:15,ind:"low",type:"policy",aud:"toG",title:"广州推动低空经济，2026 年新建 500 个低空起降设施",src:"南方网 / 国资动态",time:"12-01",hot:86,
-    desc:"广州印发推动低空经济高质量发展若干措施，明确 2026 年新建 500 个低空起降设施，低空基建加速落地。",
-    tags:["广州","500起降设施","低空政策"],url:"https://economy.southcn.com/node_e13b7c1f8b/64ec49cdb7.shtml"},
-  {id:16,ind:"low",type:"tender",aud:"toG",title:"琶洲港澳码头低空科技公园 EPC 设计施工总承包中标候选人公示",src:"广州公共资源交易中心",time:"11-27",hot:72,
+  {id:15,ind:"low",type:"product",aud:"toG",title:"广州的巨型「烧鹅」飞上天，低空文旅出圈",src:"四川在线",time:"12-01",hot:70,
+    desc:"广州巨型「烧鹅」无人机飞天，低空文旅出圈，低空经济与城市烟火气结合。",
+    tags:["低空文旅","无人机","广州"],url:"https://cbgc.scol.com.cn/news/8188186"},
+  {id:16,ind:"low",type:"policy",aud:"toG",title:"广州推动低空经济，2026 年新建 500 个低空起降设施",src:"南方网 / 国资动态",time:"12-01",hot:82,
+    desc:"广州印发推动低空经济高质量发展若干措施，明确 2026 年新建 500 个低空起降设施。",
+    tags:["广州","500起降设施"],url:"https://economy.southcn.com/node_e13b7c1f8b/64ec49cdb7.shtml"},
+  {id:17,ind:"low",type:"tender",aud:"toG",title:"琶洲港澳码头低空科技公园 EPC 设计施工总承包中标候选人公示",src:"广州公共资源交易中心",time:"11-27",hot:70,
     desc:"琶洲港澳码头低空科技公园 EPC 设计施工总承包中标候选人公示，低空文旅基建加速落地。",
     tags:["琶洲","低空公园","EPC"],url:"https://htqd.gzggzy.cn/jyfw/002001/002001001/20261127/199cf0ab-ecb2-481b-875b-fe4e1a228eb9.html"},
-  {id:17,ind:"low",type:"market",aud:"toB",title:"小鹏汇天飞行汽车制造公司增资至 17 亿，增幅约 89%",src:"搜狐汽车",time:"11-26",hot:74,
-    desc:"小鹏汇天旗下飞行汽车制造公司增资至 17 亿元、增幅约 89%，eVTOL 量产与商业化提速。",
-    tags:["小鹏汇天","增资","17亿"],url:"https://www.sohu.com/a/1106684047_122014422"},
   // GitHub 热门
-  {id:18,ind:"gh",type:"github",aud:"toB",title:"GitHub 日报（12-01）：BugHunter 11 日首位，opencode 新晋",src:"Qiita / GitHub",time:"12-01",hot:68,stars:"—",
+  {id:18,ind:"gh",type:"github",aud:"toB",title:"GitHub 日榜趋势速报（12-02）",src:"掘金 / GitHub Trending",time:"12-02",hot:68,stars:"—",
+    desc:"GitHub 日榜趋势集中在 AI Agent、开源模型与开发者工具。",
+    tags:["Trending","Agent"],url:"https://www.cnblogs.com/wflynn/p/23845904"},
+  {id:19,ind:"gh",type:"github",aud:"toB",title:"GitHub 日报（12-01）：BugHunter 11 日首位，opencode 新晋",src:"Qiita / GitHub",time:"12-01",hot:66,stars:"—",
     desc:"GitHub 日报显示 BugHunter 连续 11 日居首，opencode 成常驻榜新晋成员。",
     tags:["BugHunter","11日","opencode"],url:"https://qiita.com/Git_Dayori/items/d5f9345dec5e2c14e6f1"},
-  {id:19,ind:"gh",type:"github",aud:"toB",title:"GitHub 热榜连续八天没换人，头部项目固化",src:"掘金 / GitHub",time:"11-28",hot:64,stars:"—",
-    desc:"GitHub 热榜连续八天未换人，头部项目高度固化，新晋项目突围难度加大。",
-    tags:["热榜","八天","固化"],url:"https://juejin.cn/post/7712980904230780963"},
   {id:20,ind:"gh",type:"github",aud:"toB",title:"github-hot-hub：GitHub 热门仓库每小时归档",src:"GitHub",time:"长期",hot:64,stars:"—",
     desc:"每小时更新、按天归档 GitHub 热门仓库，适合 To B 团队持续追踪开源热点。",
     tags:["归档","追踪"],url:"https://github.com/SnailDev/github-hot-hub"},
 ];
 
 const POLICY = [
+  {t:"广东「词元经济 20 条」落地：实施六大行动、建设新型词元工厂",src:"广东省政务和数据管理局",time:"12-01",tag:"AI",url:"https://zfsg.gd.gov.cn/xxfb/mtbd/content/post_4988219.html"},
+  {t:"天河「AI 创新十条」正式上线",src:"广州市天河区政府",time:"12-01",tag:"AI",url:"http://www.thnet.gov.cn/zjth/tzth/tzdt/content/post_11129986.html"},
   {t:"广州市推动低空经济高质量发展若干措施",src:"南方网 / 广州市政府",time:"12-01",tag:"低空",url:"https://economy.southcn.com/node_e13b7c1f8b/64ec49cdb7.shtml"},
-  {t:"「十五五」广东全域智算规模力争达 4000 EFlops",src:"广东省政府",time:"11-29",tag:"AI",url:"https://finance.cnr.cn/ycbd/20261129/t20261129_527886850.shtml"},
-  {t:"广东 12 部门印发《促进词元经济高质量发展行动计划（2026—2027）》",src:"广东省政务和数据管理局",time:"11-20",tag:"AI",url:"https://zfsg.gd.gov.cn/zwgk/gggs/content/post_4982697.html"},
   {t:"广州「十五五」规划：打造全球领先空天强市",src:"广州市政府",time:"11-13",tag:"空天",url:"https://www.gz.gov.cn/gzzcwjk/gzdata/content/mpost_10833638.html"},
 ];
 
 const TENDER = [
+  {t:"城维计划—景区卫生保洁及后勤服务人员经费",src:"中国政府采购网",time:"12-01",amount:"招标公告",url:"http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261201_27794842.htm"},
+  {t:"广州白云山医药集团生物岛办公家具采购安装项目",src:"看标 / 广州",time:"12-02",amount:"招标公告",url:"https://www.kanbiao.cn/class1/299784.html"},
   {t:"广州 LNG 应急调峰气源站配套管线工程设备采购",src:"广州公共资源交易中心",time:"12-01",amount:"招标公告",url:"https://ygcg.gzggzy.cn/p92/hw/20261201/471037.html"},
   {t:"广州珠江 450 客位纯电动游船建造监理服务项目",src:"广州公共资源交易中心",time:"12-01",amount:"采购公告",url:"https://ygcg.gzggzy.cn/p92/fw/20261201/471025.html"},
   {t:"广州供电局高危场景施工作业态势感知及智能验收关键技术研究中标公示",src:"南方电网招投标",time:"11-29",amount:"中标公示",url:"http://cxwt.sc.csg.cn/zbhxrgs/1200452014.jhtml"},
-  {t:"琶洲港澳码头低空科技公园 EPC 设计施工总承包中标候选人公示",src:"广州公共资源交易中心",time:"11-27",amount:"中标公示",url:"https://htqd.gzggzy.cn/jyfw/002001/002001001/20261127/199cf0ab-ecb2-481b-875b-fe4e1a228eb9.html"},
-  {t:"黄埔老港海关缉私分局办公楼消防加压系统改造项目",src:"中国政府采购网",time:"11-25",amount:"竞争性磋商",url:"http://www.ccgp.gov.cn/cggg/zygg/jzxcs/202611/t20261125_27752047.htm"},
 ];
 
 const SOURCES = ["科技日报","新华网","人民网","中国证券网","中国金融信息网","证券时报","中国网财经","搜狐汽车","搜狐科技","经济观察报","上海有色网","36氪","经济日报","Borsa Italiana","人民银行广州分行","广东省政府","广东省科技厅","南方电网招投标","中国政府采购网","国电投电子商务平台","脉头条招投标","GitHub Trending","OSS Insight","腾讯云开发者"];
@@ -511,19 +511,19 @@ function filtered(){
 
 /* ================= hero ================= */
 function renderHero(){
-  const h = DATA.find(d=>d.id===15);
+  const h = DATA.find(d=>d.id===11);
   document.getElementById("hero").innerHTML = `
     <div class="hero-main">
       <div class="eyebrow">
         <span class="kicker">今日头条</span>
-        <span class="stamp">低空经济</span>
+        <span class="stamp">商业航天</span>
         <span class="sep"></span>
         <span class="stamp">${dateStr}</span>
       </div>
-      <h1>广州推动低空经济，2026 年新建 500 个起降设施</h1>
-      <p class="lead">广州印发推动低空经济高质量发展若干措施，明确 2026 年新建 500 个低空起降设施，低空基建加速落地。</p>
+      <h1>「广州造」火箭完成海上首秀</h1>
+      <p class="lead">「广州造」运载火箭完成海上发射首秀，广州商业航天实现从陆到海的新跨越。</p>
       <div class="hero-meta">
-        <span><b>来源</b> 南方网 · 国资动态</span>
+        <span><b>来源</b> 广州日报</span>
         <span><b>关注度</b> ${h.hot}</span>
         <span><b>时效</b> 今日</span>
       </div>
@@ -533,7 +533,7 @@ function renderHero(){
       <div class="orb">
         <div class="ring"></div>
         <span class="sat s1"></span><span class="sat s2"></span><span class="sat s3"></span>
-        <div class="orb-core"><div class="n">500</div><div class="l">低空起降设施</div></div>
+        <div class="orb-core"><div class="n">海上</div><div class="l">广州造 · 首秀</div></div>
       </div>
     </div>`;
 }
@@ -541,8 +541,8 @@ function renderHero(){
 /* ================= market strip ================= */
 const STRIP = [
   {k:"今日资讯总数",v:20,unit:"条",d:"近3天 · 7大行业",c:"#0a84ff",dir:"flat",dd:"持续更新"},
-  {k:"广东/广州政策",v:4,unit:"项",d:"低空 · 智算 · 词元",c:"#30d158",dir:"up",dd:"今日密集"},
-  {k:"招投标/课题",v:5,unit:"项",d:"低空 · 建造 · 能源",c:"#ff9f0a",dir:"up",dd:"To G 活跃"},
+  {k:"广东/广州政策",v:4,unit:"项",d:"词元 · AI · 低空",c:"#30d158",dir:"up",dd:"今日密集"},
+  {k:"招投标/课题",v:5,unit:"项",d:"建造 · 能源 · 运维",c:"#ff9f0a",dir:"up",dd:"To G 活跃"},
   {k:"GitHub 热门",v:3,unit:"个",d:"BugHunter 11 日首位",c:"#ff375f",dir:"up",dd:"持续霸榜"},
 ];
 function renderStrip(){
