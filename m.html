@@ -225,84 +225,84 @@
 <script>
 const DATA = [
   // AI
-  {id:1,ind:"ai",type:"policy",aud:"toG",title:"广州立法促进人工智能发展，新规 2027 年实施",src:"广东省政府 / 广州市",time:"12-11",hot:88,
-    desc:"广州立法促进人工智能发展，新规自 2027 年起实施，每年制定公布数据集建设清单，AI 法治化治理再进一步。",
-    tags:["广州","AI立法","数据集清单"],url:"https://www.gd.gov.cn/gdywdt/zwzt/rgznjqr/pyjz/content/post_4992018.html"},
-  {id:2,ind:"ai",type:"product",aud:"toB",title:"谷歌发布两款 Gemini 语音转录模型：8 小时录音、速度 +30%",src:"搜狐科技",time:"12-11",hot:76,
+  {id:1,ind:"ai",type:"product",aud:"toB",title:"OpenAI 发布 GPT-6.3 Astra",src:"搜狐科技",time:"12-12",hot:88,
+    desc:"OpenAI 深夜发布 GPT-6.3 Astra，审美在线、额度爆涨，被网友称为「该叫 GPT-7」。",
+    tags:["GPT-6.3","Astra","OpenAI"],url:"https://www.sohu.com/a/1113721188_413981"},
+  {id:2,ind:"ai",type:"product",aud:"toB",title:"谷歌发布两款 Gemini 语音转录模型：8 小时录音、速度 +30%",src:"搜狐科技",time:"12-11",hot:74,
     desc:"谷歌发布两款 Gemini 语音转录模型，最长支持 8 小时录音，转录速度提升 30%。",
     tags:["Gemini","语音转录","8小时"],url:"https://www.sohu.com/a/1113200443_122135404"},
-  {id:3,ind:"ai",type:"product",aud:"toB",title:"英伟达炸场 NeurIPS 2026：150+ 项硬核成果，拿下全场最佳",src:"搜狐科技",time:"12-10",hot:78,
+  {id:3,ind:"ai",type:"product",aud:"toB",title:"英伟达炸场 NeurIPS 2026：150+ 项硬核成果，拿下全场最佳",src:"搜狐科技",time:"12-10",hot:76,
     desc:"英伟达在 NeurIPS 2026 晒出 150+ 项硬核成果，拿下全场最佳，AI 算力与模型双线领先。",
     tags:["英伟达","NeurIPS","150+成果"],url:"https://www.sohu.com/a/1111688248_114760"},
-  {id:4,ind:"ai",type:"product",aud:"toB",title:"OpenAI 首曝下一代内部模型 GPT-6.3，跑分惊人",src:"网易",time:"12-10",hot:80,
-    desc:"OpenAI 首曝下一代内部模型 GPT-6.3「猛龙出洞」，跑分惊人，AI 基座模型竞争再升级。",
-    tags:["GPT-6.3","OpenAI","下一代"],url:"https://www.163.com/dy/article/LDP5UB1M0511ABV6.html"},
+  {id:4,ind:"ai",type:"policy",aud:"toG",title:"广州立法促进人工智能发展，新规 2027 年实施",src:"广东省政府 / 广州市",time:"12-11",hot:84,
+    desc:"广州立法促进人工智能发展，新规自 2027 年起实施，每年制定公布数据集建设清单。",
+    tags:["广州","AI立法","数据集清单"],url:"https://www.gd.gov.cn/gdywdt/zwzt/rgznjqr/pyjz/content/post_4992018.html"},
   // 新能源车
-  {id:5,ind:"nev",type:"market",aud:"toB",title:"全球电动汽车销量创年内新高，纯电车型成核心增长引擎",src:"搜狐",time:"12-11",hot:76,
+  {id:5,ind:"nev",type:"market",aud:"toB",title:"纯电走强、插混走弱，全球汽车产业趋势已定调？",src:"电池中国网",time:"12-11",hot:72,
+    desc:"纯电走强、插混走弱，全球汽车产业技术路线分化趋稳，纯电成为长期主流。",
+    tags:["纯电","插混","技术路线"],url:"http://www.cbea.com/djgc/202612/977611.html"},
+  {id:6,ind:"nev",type:"market",aud:"toB",title:"全球电动汽车销量创年内新高，纯电车型成核心增长引擎",src:"搜狐",time:"12-11",hot:74,
     desc:"全球电动汽车销量创年内新高，纯电车型成为核心增长引擎，全球电动化提速。",
     tags:["全球销量","年内新高","纯电"],url:"https://www.sohu.com/a/1112898553_115362"},
-  {id:6,ind:"nev",type:"market",aud:"toB",title:"AI 催化锂储需求共振，风光筑底盈利修复可期",src:"同花顺",time:"12-10",hot:70,
+  {id:7,ind:"nev",type:"market",aud:"toB",title:"AI 催化锂储需求共振，风光筑底盈利修复可期",src:"同花顺",time:"12-10",hot:68,
     desc:"券商指出 AI 催化锂储需求共振，风光新能源筑底、盈利修复可期。",
     tags:["AI锂储","风光","盈利修复"],url:"http://field.10jqka.com.cn/20261210/c682759122.shtml"},
-  {id:7,ind:"nev",type:"market",aud:"toB",title:"高盛：中国新能源车周订单按周跌 8%、同比跌 24%",src:"网易 / 高盛",time:"12-10",hot:68,
-    desc:"高盛报告显示中国新能源车周订单按周跌 8%、同比跌 24%，折扣扩大，年末促销压力加大。",
-    tags:["高盛","周订单","-24%"],url:"https://www.163.com/dy/article/LDNAA8OM05198UNI.html"},
   // 脑机接口
-  {id:8,ind:"bci",type:"product",aud:"toG",title:"全军首例全侵入式脑机接口植入手术完成",src:"人民健康",time:"12-09",hot:82,
+  {id:8,ind:"bci",type:"product",aud:"toG",title:"全军首例全侵入式脑机接口植入手术完成",src:"人民健康",time:"12-09",hot:80,
     desc:"全军首例全侵入式脑机接口植入手术完成，脑机接口在军事医疗与康复领域实现新突破。",
     tags:["全军首例","全侵入式","脑机"],url:"http://health-app.people.cn/n1/2026/1209/c14739-40848022.html"},
-  {id:9,ind:"bci",type:"research",aud:"toG",title:"脑机接口的边界与未来：当大脑连上机器会发生什么",src:"央视",time:"12-10",hot:72,
+  {id:9,ind:"bci",type:"research",aud:"toG",title:"脑机接口的边界与未来：当大脑连上机器会发生什么",src:"央视",time:"12-10",hot:70,
     desc:"央视解读脑机接口的边界与未来，当大脑连上机器，医疗康复与交互边界持续拓展。",
     tags:["边界与未来","大脑连机器"],url:"https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=13020354176299336983"},
-  {id:10,ind:"bci",type:"market",aud:"toB",title:"脑机接口产业化进程加快，细分领域投资机会受关注",src:"证券时报",time:"12-09",hot:74,
+  {id:10,ind:"bci",type:"market",aud:"toB",title:"脑机接口产业化进程加快，细分领域投资机会受关注",src:"证券时报",time:"12-10",hot:72,
     desc:"脑机接口产业化进程加快，细分领域投资机会受关注，临床与数据生态双轮驱动。",
     tags:["产业化","投资机会"],url:"https://stcn.com/article/detail/4374567.html"},
   // 商业航天
-  {id:11,ind:"aero",type:"market",aud:"toG",title:"火箭回收技术落地闯关，商业航天降本提速",src:"中国金融信息网",time:"12-10",hot:76,
-    desc:"火箭回收技术落地闯关，中国商业航天从「送入太空」转向「用好太空」，降本提速。",
-    tags:["火箭回收","落地闯关","降本"],url:"https://m.cnfin.com/wx/share?url=%2F%2Fm.cnfin.com%2Fgs-lb%2F%2Fzixun%2F20261210%2F4507014_1.html"},
-  {id:12,ind:"aero",type:"market",aud:"toG",title:"中国商业航天从「送入太空」转向「用好太空」",src:"中国证券报",time:"12-10",hot:74,
-    desc:"中国商业航天从「送入太空」转向「用好太空」，应用与商业化进入新阶段。",
-    tags:["用好太空","商业航天","应用"],url:"http://app.cnstock.com/zzb/zgzqb/html/2026-12/10/nw.D110000zgzqb_20261210_3-A06.htm"},
+  {id:11,ind:"aero",type:"product",aud:"toG",title:"「重」磅来了！我国多款重复使用运载火箭集中亮相",src:"光明网",time:"12-12",hot:82,
+    desc:"我国多款重复使用运载火箭集中亮相，可回收火箭阵营加速扩容，商业航天降本提速。",
+    tags:["重复使用火箭","集中亮相"],url:"https://m.gmw.cn/2026-12/12/content_1304594154.htm"},
+  {id:12,ind:"aero",type:"product",aud:"toG",title:"航天科技集团 5 型重复使用火箭亮相中国航展",src:"航天科技集团",time:"12-12",hot:76,
+    desc:"航天科技集团 5 型重复使用火箭亮相中国航展，重复使用火箭技术体系化展示。",
+    tags:["5型","重复使用火箭","航展"],url:"https://www.spacechina.com/n25/n2014789/n2014804/c4779963/content.html"},
   // 智能船舶
-  {id:13,ind:"ship",type:"product",aud:"toB",title:"中船七〇四所 DP-2 系统获证，首创「动力定位+自主航行」集成",src:"搜狐",time:"12-10",hot:74,
+  {id:13,ind:"ship",type:"product",aud:"toB",title:"母子船协同无人驾驶收油机在油港国际投入运行",src:"北京市科委",time:"12-12",hot:70,
+    desc:"智能所联合研制的母子船协同无人驾驶收油机在油港国际投入运行，无人船应用再拓展。",
+    tags:["母子船","无人驾驶","收油机"],url:"https://www.ncsti.gov.cn/kjdt/kcrbx2024/202612/t20261212_269162.html"},
+  {id:14,ind:"ship",type:"product",aud:"toB",title:"中船七〇四所 DP-2 系统获证，首创「动力定位+自主航行」集成",src:"搜狐",time:"12-10",hot:72,
     desc:"中船七〇四所 DP-2 系统获证，首创「动力定位+自主航行」系统集成，智能船舶核心系统国产化提速。",
     tags:["DP-2","动力定位","自主航行"],url:"https://www.sohu.com/a/1112531259_120988576"},
-  {id:14,ind:"ship",type:"research",aud:"toG",title:"复杂水域智能船舶自主航行系统与船岸协同远程驾控技术",src:"科创中国",time:"12-11",hot:68,
-    desc:"复杂水域智能船舶自主航行与船岸协同远程驾控技术攻关，内河与近海智能化提速。",
-    tags:["复杂水域","自主航行","船岸协同"],url:"https://www.kczg.org.cn/needs/detailthe?id=8428785&type=1"},
   // 低空经济
-  {id:15,ind:"low",type:"research",aud:"toG",title:"飞行汽车「造出来」了，何时才能「飞起来」？",src:"羊城晚报",time:"12-10",hot:72,
+  {id:15,ind:"low",type:"product",aud:"toB",title:"高域科技发布全新品牌主张，披露全国双基地布局",src:"广州日报",time:"12-08",hot:68,
+    desc:"高域科技发布全新品牌主张，披露全国双基地布局，飞行汽车量产与产能加速。",
+    tags:["高域科技","双基地","飞行汽车"],url:"https://news.dayoo.com/finance/202612/08/171077_55031758.htm"},
+  {id:16,ind:"low",type:"research",aud:"toG",title:"飞行汽车「造出来」了，何时才能「飞起来」？",src:"羊城晚报",time:"12-10",hot:70,
     desc:"飞行汽车「造出来」了，适航、空域与商业模式仍是「飞起来」的三大关口。",
     tags:["飞行汽车","适航","空域"],url:"https://news.ycwb.com/ikimvjitkb/content_54369816.htm"},
-  {id:16,ind:"low",type:"market",aud:"toG",title:"低空经济：寻配套、找客户、试应用、做服务",src:"搜狐",time:"12-11",hot:68,
-    desc:"低空经济进入「寻配套、找客户、试应用、做服务」的落地深耕期，生态协同提速。",
-    tags:["低空","生态协同","落地"],url:"https://www.sohu.com/a/1113200891_161795"},
-  {id:17,ind:"low",type:"policy",aud:"toG",title:"低空装备「国家队」落子，三个集群、三种分工",src:"36氪",time:"12-09",hot:76,
+  {id:17,ind:"low",type:"policy",aud:"toG",title:"低空装备「国家队」落子，三个集群、三种分工",src:"36氪",time:"12-09",hot:74,
     desc:"低空装备「国家队」落子，形成三个集群、三种分工，低空经济进入体系化、产业化新阶段。",
     tags:["国家队","低空装备","集群"],url:"https://36kr.com/p/4101550229608064"},
   // GitHub 热门
-  {id:18,ind:"gh",type:"github",aud:"toB",title:"GitHub 日榜趋势速报（12-11）",src:"掘金 / GitHub Trending",time:"12-11",hot:66,stars:"—",
-    desc:"GitHub 日榜趋势集中在 AI Agent、开源模型与开发者工具。",
-    tags:["Trending","Agent"],url:"https://juejin.cn/post/7717580970983866394"},
-  {id:19,ind:"gh",type:"github",aud:"toB",title:"GitHub 日报（12-11）：orca +3,294 两日连续首位",src:"Qiita / GitHub",time:"12-11",hot:64,stars:"—",
-    desc:"GitHub 日报显示 orca 以 +3,294 星两日连续居首，常驻榜成员大幅更替。",
-    tags:["orca","+3294","日报"],url:"https://qiita.com/Git_Dayori/items/bd530a978ff021aa5294"},
+  {id:18,ind:"gh",type:"github",aud:"toB",title:"RepoWatch：GitHub 每日趋势排行（12-12）",src:"RepoWatch",time:"12-12",hot:66,stars:"—",
+    desc:"RepoWatch 每日趋势排行，追踪今日全球涨星最快的开源仓库。",
+    tags:["Trending","排行"],url:"https://repowatch.top/en/daily/2026-12-12"},
+  {id:19,ind:"gh",type:"github",aud:"toB",title:"GitHub 趋势日报（12-12）",src:"RepoWatch",time:"12-12",hot:64,stars:"—",
+    desc:"GitHub 12-12 趋势日报，AI Agent 与开发者工具持续领跑。",
+    tags:["趋势日报","Agent"],url:"https://repowatch.top/reports/daily/2026-12-12"},
   {id:20,ind:"gh",type:"github",aud:"toB",title:"github-hot-hub：GitHub 热门仓库每小时归档",src:"GitHub",time:"长期",hot:64,stars:"—",
     desc:"每小时更新、按天归档 GitHub 热门仓库，适合 To B 团队持续追踪开源热点。",
     tags:["归档","追踪"],url:"https://github.com/SnailDev/github-hot-hub"},
 ];
 const POLICY = [
   {t:"广州立法促进人工智能发展，新规 2027 年实施",src:"广州市政府",time:"12-11",tag:"AI",url:"https://www.gd.gov.cn/gdywdt/zwzt/rgznjqr/pyjz/content/post_4992018.html"},
-  {t:"广东省制造业赋能奖励专项资金（2026-2028 年）政策",src:"广东省工信厅",time:"12-09",tag:"AI",url:"https://www.gd.gov.cn/zwgk/gongbao/2026/27/content/post_4991788.html"},
+  {t:"广东省制造业赋能奖励专项资金（2026-2028 年）政策解读",src:"广东省工信厅",time:"12-11",tag:"AI",url:"https://gdii.gd.gov.cn/zcjd3267/content/post_4992683.html"},
   {t:"专家解读：推动数字经济加快向数智经济演进（数字广东「十五五」）",src:"广东省政务和数据管理局",time:"12-09",tag:"AI",url:"https://www.gd.gov.cn/zwgk/zcjd/mtjd/content/post_4981694.html"},
   {t:"广东「词元经济 20 条」落地：实施六大行动、建设新型词元工厂",src:"广东省政务和数据管理局",time:"12-01",tag:"AI",url:"https://zfsg.gd.gov.cn/xxfb/mtbd/content/post_4988219.html"},
 ];
 const TENDER = [
-  {t:"广东省网上中介服务超市（多项目采购）",src:"广东省政务服务网",time:"12-09",amount:"采购公告",url:"https://ygp.gdzwfw.gov.cn/zjfwcs/gd-zjcs-pub/purchaseNotice/view/4401006986794052612071318"},
-  {t:"城投物业公司九个在管项目绿化专项提升工程",src:"广州公共资源交易中心",time:"12-07",amount:"比选公告",url:"https://ygcg.gzggzy.cn/p92/qt/20261207/473966.html"},
+  {t:"广州市花都区机关事务管理局 2027-2029 年保安服务（二次）招标",src:"中国政府采购网",time:"12-10",amount:"招标公告",url:"http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261210_27857939.htm"},
+  {t:"2027 年大件垃圾和园林绿化垃圾分类收运处理项目（二次）招标",src:"中国政府采购网",time:"12-10",amount:"招标公告",url:"http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261210_27857971.htm"},
+  {t:"龙穴街道街坊之家和综合养老服务中心运营项目",src:"中国政府采购网",time:"12-09",amount:"竞争性磋商",url:"http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/202612/t20261209_27849637.htm"},
   {t:"广州净水公司 2026-2027 设备设施更新改造（第一批）（第四次）中标结果",src:"广州公共资源交易中心",time:"12-09",amount:"中标公告",url:"https://ygcg.gzggzy.cn/p92/hw2/20261209/474683.html"},
-  {t:"广州白云山天心制药零星维修工程中标候选人公示",src:"广州公共资源交易中心",time:"12-08",amount:"中标公示",url:"https://ygcg.gzggzy.cn/p92/qt3/20261208/474324.html"},
   {t:"广州一、八号线轨道设备局部更新改造项目（2026-2030）招标",src:"广州公共资源交易中心",time:"12-08",amount:"招标公告",url:"http://www.gzebpubservice.cn/jyfw/002001/002001001/20261208/fcdd7e68-b1b9-4445-801b-1d96e3bab62c.html"},
 ];
 const INDUSTRIES = [
@@ -361,9 +361,9 @@ function renderFeed(){
   const hero=`
     <div class="hero">
       <span class="kicker">● 今日头条 · AI</span>
-      <h1>广州立法促进人工智能发展</h1>
-      <div class="lead">广州立法促进人工智能发展，新规 2027 年实施，每年制定数据集建设清单。</div>
-      <div class="hmeta"><span><b>来源</b> 广东省政府</span><span><b>关注度</b> 88</span><span><b>时效</b> 今日</span></div>
+      <h1>OpenAI 发布 GPT-6.3 Astra</h1>
+      <div class="lead">OpenAI 深夜发布 GPT-6.3 Astra，审美在线、额度爆涨。</div>
+      <div class="hmeta"><span><b>来源</b> 搜狐科技</span><span><b>关注度</b> 88</span><span><b>时效</b> 今日</span></div>
     </div>
     <div class="stats">
       <div class="stat c1"><div class="k">今日资讯</div><div class="v">${DATA.length}</div><div class="d">近3天 · 7大行业</div></div>
