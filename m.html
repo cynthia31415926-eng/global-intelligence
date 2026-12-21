@@ -225,69 +225,69 @@
 <script>
 const DATA = [
   // AI
-  {id:1,ind:"ai",type:"product",aud:"toB",title:"谷歌 Gemini Helium 更快更便宜，AI 竞赛转向价格竞争",src:"搜狐科技",time:"12-19",hot:78,
+  {id:1,ind:"ai",type:"product",aud:"toB",title:"腾讯研究院 AI 速递（12-21）",src:"腾讯研究院",time:"12-21",hot:70,
+    desc:"腾讯研究院 AI 速递 12-21，汇总当日全球 AI 最新动态与趋势。",
+    tags:["腾讯研究院","AI速递"],url:"https://www.sohu.com/a/1117475028_455313"},
+  {id:2,ind:"ai",type:"product",aud:"toB",title:"谷歌 Gemini Helium 更快更便宜，AI 竞赛转向价格竞争",src:"搜狐科技",time:"12-19",hot:76,
     desc:"谷歌推出更快、更便宜的 Gemini Helium 模型，瞄准高频编程任务并大幅降低成本，AI 竞赛转向价格战。",
     tags:["Gemini Helium","价格竞争","降本"],url:"https://www.sohu.com/a/1116815646_122014422"},
-  {id:2,ind:"ai",type:"policy",aud:"toG",title:"广州完善「基础层—技术层—应用层」AI 产业链条",src:"广州市政府",time:"12-18",hot:76,
+  {id:3,ind:"ai",type:"policy",aud:"toG",title:"广州完善「基础层—技术层—应用层」AI 产业链条",src:"广州市政府",time:"12-18",hot:74,
     desc:"广州着力完善覆盖「基础层—技术层—应用层」的人工智能产业链条，AI 产业生态加速成型。",
     tags:["广州","AI产业链","三层"],url:"https://www.gz.gov.cn/szgzkfgx/zdgz/content/post_11157247.html"},
-  {id:3,ind:"ai",type:"product",aud:"toB",title:"Thinking Machines 开放实时交互模型 Inkling Interaction",src:"IT 速递",time:"12-17",hot:68,
-    desc:"Thinking Machines 开放实时交互模型 Inkling Interaction，实时语音与交互智能体再添新军。",
-    tags:["Thinking Machines","Inkling","实时交互"],url:"https://www.itsdw.cn/news/62531.html"},
-  {id:4,ind:"ai",type:"product",aud:"toB",title:"DeepSeek 更新轻量模型，昇腾芯片参与训练，代码修复测试登顶",src:"IT 速递",time:"12-16",hot:70,
+  {id:4,ind:"ai",type:"product",aud:"toB",title:"DeepSeek 更新轻量模型，昇腾芯片参与训练，代码修复测试登顶",src:"IT 速递",time:"12-16",hot:68,
     desc:"DeepSeek 更新轻量模型，昇腾芯片参与训练，代码修复测试登顶，国产算力+模型协同突破。",
     tags:["DeepSeek","昇腾芯片","代码修复"],url:"https://www.itsdw.cn/news/62145.html"},
   // 新能源车
-  {id:5,ind:"nev",type:"market",aud:"toB",title:"2026 中国汽车大盘点：新能源汽车成为产业主场",src:"今日头条",time:"12-19",hot:76,
+  {id:5,ind:"nev",type:"market",aud:"toB",title:"锂电行业增速放缓但分化加剧，宁德时代等阿尔法龙头迎新机遇",src:"中财网",time:"12-20",hot:72,
+    desc:"锂电行业增速放缓但分化加剧，宁德时代等阿尔法龙头迎结构性新机遇。",
+    tags:["锂电","分化","宁德时代"],url:"https://futures.cfi.cn/p20261220000425.html"},
+  {id:6,ind:"nev",type:"market",aud:"toB",title:"2026 中国汽车大盘点：新能源汽车成为产业主场",src:"今日头条",time:"12-19",hot:74,
     desc:"2026 中国汽车大盘点发布，新能源汽车成为产业主场的这一年，电动化全面提速。",
     tags:["2026盘点","新能源主场"],url:"https://www.toutiao.com/article/7720241810173329960/"},
-  {id:6,ind:"nev",type:"market",aud:"toB",title:"2026 新能源汽车产销同比上涨，销量达汽车新车总销量 5 成以上",src:"隆众资讯",time:"12-17",hot:72,
+  {id:7,ind:"nev",type:"market",aud:"toB",title:"2026 新能源汽车产销同比上涨，销量达汽车新车总销量 5 成以上",src:"隆众资讯",time:"12-17",hot:70,
     desc:"2026 新能源汽车产销量同比上涨，销量达汽车新车总销量的 5 成以上，电动化里程碑。",
     tags:["2026产销","5成以上"],url:"https://www.oilchem.net/26-1217-15-e9c11c7ec0d1f77f.html"},
-  {id:7,ind:"nev",type:"market",aud:"toB",title:"湘财证券：维持电力设备增持评级，关注宁德时代等龙头",src:"证券之星",time:"12-18",hot:66,
-    desc:"湘财证券维持电力设备增持评级，关注宁德时代等龙头，锂电产业链景气延续。",
-    tags:["湘财证券","增持","宁德时代"],url:"https://wap.stockstar.com/detail/IG2026121800020042"},
   // 脑机接口
-  {id:8,ind:"bci",type:"product",aud:"toG",title:"番禺把「意念控物」搬进康复病房",src:"腾讯",time:"12-19",hot:84,
+  {id:8,ind:"bci",type:"market",aud:"toG",title:"脑机接口临床转化提速，广州错位布局产业集聚区",src:"中国经济时报",time:"12-20",hot:76,
+    desc:"脑机接口临床转化提速，广州错位布局产业集聚区，形成差异化脑机产业生态。",
+    tags:["广州","脑机产业","集聚区"],url:"https://jjsb.cet.com.cn/show_546000.html"},
+  {id:9,ind:"bci",type:"product",aud:"toG",title:"番禺把「意念控物」搬进康复病房",src:"腾讯",time:"12-19",hot:80,
     desc:"科幻片里的「意念控物」在广州番禺康复病房落地，脑机接口康复应用走进真实临床场景。",
     tags:["番禺","意念控物","康复"],url:"https://news.qq.com/rain/a/20261219A0CDNR00"},
-  {id:9,ind:"bci",type:"market",aud:"toG",title:"昌平集聚 49 家企业，加速脑机接口临床探索",src:"北京市科委",time:"12-16",hot:70,
+  {id:10,ind:"bci",type:"market",aud:"toG",title:"昌平集聚 49 家企业，加速脑机接口临床探索",src:"北京市科委",time:"12-16",hot:68,
     desc:"昌平生命园集聚 49 家企业，加速脑机接口临床探索，筑牢转化底座。",
     tags:["昌平","49家企业","临床探索"],url:"https://www.ncsti.gov.cn/kjdt/scyq/wlkxc/wldt/202612/t20261216_269724.html"},
-  {id:10,ind:"bci",type:"research",aud:"toG",title:"中国脑机接口科研成果加速走向临床应用",src:"人民健康",time:"12-16",hot:72,
-    desc:"中国脑机接口科研成果加速走向临床应用，从实验室到临床的转化路径日益清晰。",
-    tags:["科研成果","临床应用"],url:"http://health-app.people.cn/n1/2026/1216/c14739-40852138.html"},
   // 商业航天
-  {id:11,ind:"aero",type:"product",aud:"toG",title:"我国火箭回收，有新突破！",src:"光明网",time:"12-19",hot:78,
-    desc:"我国火箭回收技术取得新突破，可回收火箭能力持续跃升。",
-    tags:["火箭回收","新突破"],url:"https://m.gmw.cn/2026-12/19/content_1304596644.htm"},
-  {id:12,ind:"aero",type:"product",aud:"toG",title:"我国又一型重复使用火箭完成垂直起降技术验证",src:"人民日报",time:"12-19",hot:80,
-    desc:"我国又一型重复使用火箭完成垂直起降技术验证，可回收火箭阵营加速扩容。",
-    tags:["重复使用火箭","垂直起降","验证"],url:"http://paper.people.com.cn/rmrb/pc/content/202612/19/content_30197831.html"},
+  {id:11,ind:"aero",type:"product",aud:"toB",title:"火鸟六号精准「归巢」，商业航天复用降本元年将至",src:"东方财富",time:"12-21",hot:86,
+    desc:"火鸟六号精准「归巢」，商业航天复用降本元年将至，可回收火箭商业化提速。",
+    tags:["火鸟六号","归巢","复用降本"],url:"https://finance.eastmoney.com/a/202612213959966820.html"},
+  {id:12,ind:"aero",type:"product",aud:"toB",title:"SpaceX 星舰再战飞船、助推器「双回收」",src:"网易",time:"12-20",hot:78,
+    desc:"SpaceX 星舰再战飞船、助推器「双回收」，能否开创入轨级火箭完整回收先例受关注。",
+    tags:["SpaceX","星舰","双回收"],url:"https://m.163.com/dy/article/LE9QVSG805198CJN.html"},
   // 智能船舶
-  {id:13,ind:"ship",type:"product",aud:"toB",title:"全球首艘智能型 LPG 船将命名交付，集成七〇四所三大智能系统",src:"中国证券网",time:"12-14",hot:68,
+  {id:13,ind:"ship",type:"product",aud:"toB",title:"全球首艘智能型 LPG 船将命名交付，集成七〇四所三大智能系统",src:"中国证券网",time:"12-14",hot:66,
     desc:"全球首艘智能型 LPG 船将命名交付，集成中船七〇四所三大智能系统，智能船舶再下一城。",
     tags:["智能LPG船","七〇四所","三大系统"],url:"https://www.cnstock.com/commonDetail/842384"},
-  {id:14,ind:"ship",type:"product",aud:"toB",title:"科学岛团队联合研制母子船协同无人驾驶收油机投入运行",src:"中科院合肥",time:"12-14",hot:66,
+  {id:14,ind:"ship",type:"product",aud:"toB",title:"科学岛团队联合研制母子船协同无人驾驶收油机投入运行",src:"中科院合肥",time:"12-14",hot:64,
     desc:"科学岛团队联合研制的母子船协同无人驾驶收油机在油港国际投入运行，无人船应用再拓展。",
     tags:["母子船","无人驾驶","收油机"],url:"http://www.hfcas.ac.cn/kxyj/kyjz/202612/t20261214_8324786.html"},
   // 低空经济
-  {id:15,ind:"low",type:"product",aud:"toG",title:"海珠区建成全国首个低空表演融媒体平台",src:"广州海珠",time:"12-19",hot:68,
+  {id:15,ind:"low",type:"product",aud:"toG",title:"从造汽车到造飞行汽车，广州低空经济新添「未来独角兽」",src:"深圳商报",time:"12-19",hot:74,
+    desc:"广州从造汽车到造飞行汽车，低空经济新添「未来独角兽」，飞行汽车量产提速。",
+    tags:["广州","飞行汽车","未来独角兽"],url:"https://www.sfccn.com/2026/12-19/xMMDE0NzNfMjM0NDMxMQ.html"},
+  {id:16,ind:"low",type:"product",aud:"toG",title:"海珠区建成全国首个低空表演融媒体平台",src:"广州海珠",time:"12-19",hot:66,
     desc:"广州海珠区建成全国首个低空表演融媒体平台，低空文旅与城市营销融合出新。",
     tags:["海珠","低空表演","融媒体"],url:"https://www.gz.gov.cn/xw/zwlb/gqdt/hzq/content/post_11160448.html"},
-  {id:16,ind:"low",type:"policy",aud:"toG",title:"广州天河织密低空安全防线，护航新业态健康发展",src:"中国警察网",time:"12-18",hot:70,
+  {id:17,ind:"low",type:"policy",aud:"toG",title:"广州天河织密低空安全防线，护航新业态健康发展",src:"中国警察网",time:"12-18",hot:68,
     desc:"广州天河织密低空安全防线，护航低空新业态健康发展，低空治理体系完善。",
     tags:["天河","低空安全","治理"],url:"https://news.cpd.com.cn/n3559/1226/t_1263219.html"},
-  {id:17,ind:"low",type:"market",aud:"toG",title:"广东低空经济加速落地，广州深圳珠海三核驱动新质生产力",src:"中财网",time:"12-14",hot:68,
-    desc:"广东低空经济加速落地，广州、深圳、珠海三核驱动新质生产力，低空产业集聚提速。",
-    tags:["广东低空","三核驱动","新质生产力"],url:"https://wt.cfi.cn/p20261214000216.html"},
   // GitHub 热门
-  {id:18,ind:"gh",type:"github",aud:"toB",title:"GitHub 日榜趋势速报（12-20）",src:"掘金 / GitHub Trending",time:"12-20",hot:66,stars:"—",
-    desc:"GitHub 日榜趋势集中在 AI Agent、开源模型与开发者工具。",
-    tags:["Trending","Agent"],url:"https://juejin.cn/post/7720855361608941618"},
-  {id:19,ind:"gh",type:"github",aud:"toB",title:"GitHub 日报（12-20）：anarlog、NeoRead、Pojun",src:"Qiita / GitHub",time:"12-20",hot:64,stars:"—",
-    desc:"GitHub 日报显示 Rust 会议纪要 anarlog、论文 PDF NeoRead 与渗透测试 Pojun 上榜。",
-    tags:["anarlog","NeoRead","日报"],url:"https://qiita.com/Git_Dayori/items/e12a9cdb3a5352b58a89"},
+  {id:18,ind:"gh",type:"github",aud:"toB",title:"逛逛 GitHub（12-21）：google/GNM 单日 +1241⭐",src:"AI Know",time:"12-21",hot:66,stars:"—",
+    desc:"google/GNM 单日 +1241⭐，参数化人体模型生态起步，开源热点聚焦生成模型。",
+    tags:["google/GNM","+1241"],url:"https://aiknow.org.cn/daily/open-source/2026-12-21.html"},
+  {id:19,ind:"gh",type:"github",aud:"toB",title:"GitHub Trending 每日 Star 榜 Top 10（12-21）",src:"APEX 中文社区",time:"12-21",hot:64,stars:"—",
+    desc:"GitHub Trending 每日 Star 榜 Top 10，AI 工具与生成模型持续领跑。",
+    tags:["Trending","Top 10"],url:"https://oracleapex.cn/ords/f?p=100:14:::::P14_THREAD_ID:39210"},
   {id:20,ind:"gh",type:"github",aud:"toB",title:"github-hot-hub：GitHub 热门仓库每小时归档",src:"GitHub",time:"长期",hot:64,stars:"—",
     desc:"每小时更新、按天归档 GitHub 热门仓库，适合 To B 团队持续追踪开源热点。",
     tags:["归档","追踪"],url:"https://github.com/SnailDev/github-hot-hub"},
@@ -299,11 +299,11 @@ const POLICY = [
   {t:"《广东省算力发展「十五五」规划》印发（韶关集群算力互联互通）",src:"广东省发改委",time:"12-12",tag:"AI",url:"https://www.gd.gov.cn/gdywdt/zwzt/rgznjqr/zcwj/content/post_4985489.html"},
 ];
 const TENDER = [
+  {t:"黄村街道 2026 年度违法建（构）筑物拆除服务",src:"广东省政府采购网",time:"12-20",amount:"竞争性磋商",url:"https://gdgpo.czt.gd.gov.cn/maincms-web/noticeGd?type=notice&id=f7a7a661-18cd-4769-953a-4801bc3f9a54"},
+  {t:"广州市荔湾区人民法院 2027 年度食材配送服务采购",src:"广东省政府采购网",time:"12-20",amount:"竞争性磋商",url:"https://gdgpo.czt.gd.gov.cn/maincms-web/noticeGd?type=notice&id=841feb37-3a02-4bee-b105-88cc31057ad6"},
+  {t:"光塔街居家社区养老服务项目",src:"广州群生招标",time:"12-21",amount:"竞争性磋商",url:"http://www.gzqunsheng.com/info2-detail.php?InfoId=31600"},
   {t:"城维计划—石门国家森林公园卫生保洁经费",src:"中国政府采购网",time:"12-18",amount:"竞争性磋商",url:"http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/202612/t20261218_27911803.htm"},
-  {t:"广州莲花山景区 2027 年燃油供应服务（第二次）采购",src:"广州产权交易所",time:"12-14",amount:"采购公告",url:"https://www.gzsun.com.cn/cgdt/001002/001002001/20261214/e70e9e24-b78f-4937-aaac-d816e2fa55b5.html"},
   {t:"海珠区残联 2027 年社区精神康复综合服务中心采购",src:"广州市海珠区政府",time:"12-18",amount:"竞争性磋商",url:"https://www.haizhu.gov.cn/hzdt/tzgg/zbtg/content/post_11159213.html"},
-  {t:"南沙区东涌镇鱼窝头敬老院饭堂食材配送服务",src:"广州市南沙区政府",time:"12-18",amount:"竞争性磋商",url:"http://www.gzns.gov.cn/zwgk/bzml/sdly/zdjsxm/ggzyjy/content/post_11160427.html"},
-  {t:"龙湖街 2027 年养老服务设施委托运营项目",src:"广州市黄埔区政府",time:"12-18",amount:"竞争性磋商",url:"http://www.hp.gov.cn/gzjg/jz/lhjdbsc15/xxgk/content/post_11159140.html"},
 ];
 const INDUSTRIES = [
   {key:"ai",name:"AI",color:"#0a84ff"},
@@ -360,10 +360,10 @@ function renderFeed(){
   const list=feedList();
   const hero=`
     <div class="hero">
-      <span class="kicker">● 今日头条 · 脑机接口</span>
-      <h1>番禺把「意念控物」搬进康复病房</h1>
-      <div class="lead">科幻片里的意念控物在番禺康复病房落地，脑机康复走进临床。</div>
-      <div class="hmeta"><span><b>来源</b> 腾讯</span><span><b>关注度</b> 84</span><span><b>时效</b> 近1天</span></div>
+      <span class="kicker">● 今日头条 · 商业航天</span>
+      <h1>火鸟六号精准「归巢」，复用降本元年将至</h1>
+      <div class="lead">火鸟六号精准归巢，商业航天复用降本元年将至。</div>
+      <div class="hmeta"><span><b>来源</b> 东方财富</span><span><b>关注度</b> 86</span><span><b>时效</b> 今日</span></div>
     </div>
     <div class="stats">
       <div class="stat c1"><div class="k">今日资讯</div><div class="v">${DATA.length}</div><div class="d">近3天 · 7大行业</div></div>
