@@ -225,69 +225,69 @@
 <script>
 const DATA = [
   // AI
-  {id:1,ind:"ai",type:"policy",aud:"toG",title:"广东：2028 年底规上工业企业实现 AI 应用全覆盖",src:"广东省政府",time:"12-24",hot:88,
+  {id:1,ind:"ai",type:"product",aud:"toB",title:"SpaceX 大模型训练按下快进键，6 个月任务现约 20 天完成",src:"经济观察报",time:"12-25",hot:82,
+    desc:"马斯克称 SpaceX 大模型训练原本 6 个多月任务现在约 20 天完成，超算与训练效率跃升。",
+    tags:["SpaceX","大模型训练","20天"],url:"https://jg-static.eeo.com.cn/article/info?id=eb213c9d7e43c7e2038417da577f7e43"},
+  {id:2,ind:"ai",type:"policy",aud:"toG",title:"广东：2028 年底规上工业企业实现 AI 应用全覆盖",src:"广东省政府",time:"12-24",hot:84,
     desc:"广东提出到 2028 年底规上工业企业实现 AI 应用全覆盖，促进人工智能深度融入生产制造全链条。",
     tags:["广东","AI全覆盖","规上工业"],url:"https://www.gd.gov.cn/gdywdt/zwzt/kjzlzq/cy/content/post_5009366.html"},
-  {id:2,ind:"ai",type:"product",aud:"toB",title:"马斯克宣布 Grok 4.8 改用 1.8 万亿参数循环模型",src:"网易 / 大河财立方",time:"12-24",hot:80,
+  {id:3,ind:"ai",type:"product",aud:"toB",title:"马斯克宣布 Grok 4.8 改用 1.8 万亿参数循环模型",src:"网易 / 大河财立方",time:"12-24",hot:76,
     desc:"马斯克宣布 Grok 4.8 改用 1.8 万亿参数循环模型，3.6 万亿参数模型已启动训练。",
     tags:["Grok 4.8","1.8T","循环模型"],url:"https://www.163.com/dy/article/LEVOQ3OH0556I485.html"},
-  {id:3,ind:"ai",type:"policy",aud:"toG",title:"《广州市人工智能发展促进条例》明年施行",src:"广州市政府",time:"12-24",hot:78,
-    desc:"为 AI 立法！《广州市人工智能发展促进条例》将于明年施行，广州 AI 法治化落地。",
-    tags:["广州","AI条例","明年施行"],url:"https://www.gz.gov.cn/zt/gzlfzgzld/gzld/content/post_11168382.html"},
-  {id:4,ind:"ai",type:"product",aud:"toB",title:"Kimi 首个 Flash 模型 K3.2 Flash 发布",src:"搜狐科技",time:"12-22",hot:76,
+  {id:4,ind:"ai",type:"product",aud:"toB",title:"Kimi 首个 Flash 模型 K3.2 Flash 发布",src:"搜狐科技",time:"12-22",hot:74,
     desc:"Kimi 发布首个 Flash 模型 K3.2 Flash，国产大模型轻量化与性价比再升级。",
     tags:["Kimi","K3.2 Flash","月之暗面"],url:"https://www.sohu.com/a/1118535385_114760"},
   // 新能源车
-  {id:5,ind:"nev",type:"market",aud:"toB",title:"动力电池「两本账」：产量是装车的两倍多",src:"界面新闻",time:"12-23",hot:70,
+  {id:5,ind:"nev",type:"market",aud:"toB",title:"动力电池「两本账」：产量是装车的两倍多",src:"界面新闻",time:"12-23",hot:68,
     desc:"动力电池「两本账」：同一个月产量是装车的两倍多，产能与需求错配值得关注。",
     tags:["动力电池","产量装车","错配"],url:"https://www.jiemian.com/article/15479873.html"},
-  {id:6,ind:"nev",type:"market",aud:"toB",title:"从规模扩张到结构优化，汽车产业转型突围谋增量",src:"搜狐",time:"12-22",hot:66,
+  {id:6,ind:"nev",type:"market",aud:"toB",title:"从规模扩张到结构优化，汽车产业转型突围谋增量",src:"搜狐",time:"12-22",hot:64,
     desc:"汽车产业从规模扩张转向结构优化，转型突围谋增量，产业升级进入深水区。",
     tags:["结构优化","转型","增量"],url:"https://www.sohu.com/a/1118459820_121857546"},
-  {id:7,ind:"nev",type:"market",aud:"toB",title:"机构：国内外储能需求齐头并进，经济性兑现是关键",src:"同花顺",time:"12-21",hot:64,
+  {id:7,ind:"nev",type:"market",aud:"toB",title:"机构：国内外储能需求齐头并进，经济性兑现是关键",src:"同花顺",time:"12-21",hot:62,
     desc:"机构指出国内外储能需求齐头并进，经济性兑现与库存扰动是后续关键。",
     tags:["储能","需求共振","经济性"],url:"http://stock.10jqka.com.cn/20261221/c683090123.shtml"},
   // 脑机接口
-  {id:8,ind:"bci",type:"market",aud:"toB",title:"马斯克脑机接口公司新动态，603221 拟跨界收购",src:"证券时报",time:"12-24",hot:72,
-    desc:"马斯克旗下脑机接口公司新动态，上市公司 603221 拟跨界收购，脑机资本热度再起。",
-    tags:["脑机","跨界收购","资本"],url:"https://www.stcn.com/article/detail/4393913.html"},
-  {id:9,ind:"bci",type:"product",aud:"toG",title:"脑机接口为中国残障人士打开新可能",src:"新华网",time:"12-24",hot:70,
-    desc:"新华社英文报道脑机接口为中国残障人士打开新可能，康复与交互应用持续拓展。",
-    tags:["脑机","残障","康复"],url:"https://english.news.cn/20261224/4f4d4aa259cb4eea95bc3fa57badddbf/c.html"},
-  {id:10,ind:"bci",type:"product",aud:"toG",title:"马斯克称视觉脑机接口已具备首例人体植入条件",src:"IT 速递",time:"12-23",hot:76,
+  {id:8,ind:"bci",type:"research",aud:"toG",title:"信通院：中国脑机接口产业五大鲜明特征，全球进入并跑阶段",src:"中国信通院",time:"12-25",hot:74,
+    desc:"中国信通院李文宇指出中国脑机接口产业呈现五大鲜明特征，在全球整体进入并跑阶段。",
+    tags:["信通院","五大特征","并跑"],url:"https://www.mei.net.cn/xghy/202612/651617937450375061.html"},
+  {id:9,ind:"bci",type:"research",aud:"toG",title:"方方：脑机接口的下一步，是读懂大脑、写入大脑",src:"新华网",time:"12-25",hot:70,
+    desc:"专家方方表示脑机接口的下一步是读懂大脑、写入大脑，脑机能力边界持续拓展。",
+    tags:["脑机","读懂大脑","写入大脑"],url:"https://app.xinhuanet.com/news/article.html?articleId=20261225b9c162ca651840cda7d962a935ba7c65"},
+  {id:10,ind:"bci",type:"product",aud:"toG",title:"马斯克称视觉脑机接口已具备首例人体植入条件",src:"IT 速递",time:"12-23",hot:72,
     desc:"马斯克称视觉脑机接口（盲视）已具备首例人体植入条件，仅待监管批准。",
     tags:["视觉脑机","盲视","人体植入"],url:"https://www.itsdw.cn/news/64610.html"},
   // 商业航天
-  {id:11,ind:"aero",type:"product",aud:"toB",title:"宇石空间朱新文：自研火箭预计 2027 年飞向太空",src:"百度 / 专访",time:"12-24",hot:72,
+  {id:11,ind:"aero",type:"product",aud:"toB",title:"星舰首次实现两级完整回收，人类迈向跨行星运输",src:"中国经济网",time:"12-25",hot:82,
+    desc:"星舰首次实现两级完整回收，SpaceX 称人类迈向跨行星运输，完全复用里程碑。",
+    tags:["星舰","两级回收","跨行星"],url:"https://h5.drcnet.com.cn/docview.aspx?version=finance&docid=8442698&leafid=3065&chnid=5199"},
+  {id:12,ind:"aero",type:"product",aud:"toB",title:"宇石空间朱新文：自研火箭预计 2027 年飞向太空",src:"百度 / 专访",time:"12-24",hot:70,
     desc:"宇石空间朱新文透露自研火箭预计 2027 年飞向太空，民营火箭再添新军。",
     tags:["宇石空间","自研火箭","2027"],url:"https://baijiahao.baidu.com/s?id=1885437496043251790"},
-  {id:12,ind:"aero",type:"product",aud:"toG",title:"湖南造「筷子」计划 2028 年前后首次「夹」火箭",src:"搜狐",time:"12-24",hot:70,
-    desc:"商业航天新技术亮相长沙，湖南造「筷子」计划 2028 年前后首次「夹」火箭。",
-    tags:["湖南","筷子","夹火箭"],url:"https://www.sohu.com/a/1119416036_123753"},
   // 智能船舶
-  {id:13,ind:"ship",type:"product",aud:"toB",title:"全球首艘智能型 LPG 船交付，搭载中船自研三大智能系统",src:"国际船舶网",time:"12-23",hot:70,
+  {id:13,ind:"ship",type:"product",aud:"toB",title:"全球首艘智能型 LPG 船交付，搭载中船自研三大智能系统",src:"国际船舶网",time:"12-23",hot:68,
     desc:"全球首艘智能型 LPG 船正式交付，搭载中船自研三大智能系统，智能船舶里程碑。",
     tags:["智能LPG船","交付","三大系统"],url:"https://news.sol.com.cn/html/2026-12-23/AE679C52277DBF91D.shtml"},
-  {id:14,ind:"ship",type:"product",aud:"toB",title:"长江上，一艘万吨级纯电船开始「智驾」",src:"澎湃新闻",time:"12-04",hot:62,
+  {id:14,ind:"ship",type:"product",aud:"toB",title:"长江上，一艘万吨级纯电船开始「智驾」",src:"澎湃新闻",time:"12-04",hot:60,
     desc:"长江上一艘万吨级纯电船开始「智驾」，内河航运智能化与绿色化迈出关键一步。",
     tags:["万吨级","纯电船","智驾"],url:"https://baijiahao.baidu.com/s?id=1883530357814577658"},
   // 低空经济
-  {id:15,ind:"low",type:"policy",aud:"toG",title:"2026 低空安全治理协同创新研讨会将举行",src:"广州日报",time:"12-23",hot:68,
-    desc:"2026 低空安全治理协同创新研讨会将举行，安全护航、协同发展，低空治理提速。",
-    tags:["低空安全","治理","研讨会"],url:"https://news.dayoo.com/gzrbrmt/202612/23/170615_55036264.htm"},
-  {id:16,ind:"low",type:"product",aud:"toG",title:"粤澳联手，低空经济产教融合中心在广州南沙揭牌",src:"今日头条",time:"12-23",hot:70,
+  {id:15,ind:"low",type:"policy",aud:"toG",title:"广州低空安全创新港起势，天河发出空天邀约",src:"21 世纪经济报道",time:"12-25",hot:80,
+    desc:"广州天河打造低空安全创新港，联合各方发布全新安保体系，低空与空天产业协同提速。",
+    tags:["天河","低空安全创新港","空天邀约"],url:"https://m.21jingji.com/article/20261225/herald/cc1cd14c7afbf600bd07197f1c52a0f6.html"},
+  {id:16,ind:"low",type:"policy",aud:"toG",title:"2026 低空安全治理协同创新研讨会在天河举行",src:"羊城晚报",time:"12-25",hot:70,
+    desc:"2026 低空安全治理协同创新研讨会在天河举行，安全护航、协同发展。",
+    tags:["低空安全","治理","天河"],url:"https://news.ycwb.com/ikimvjitin/content_54384271.htm"},
+  {id:17,ind:"low",type:"product",aud:"toG",title:"粤澳联手，低空经济产教融合中心在广州南沙揭牌",src:"今日头条",time:"12-23",hot:68,
     desc:"粤澳联手，低空经济产教融合中心在广州南沙揭牌，低空人才与产业协同提速。",
     tags:["粤澳","南沙","产教融合"],url:"https://www.toutiao.com/article/7722472878607893026/"},
-  {id:17,ind:"low",type:"product",aud:"toG",title:"从造汽车到造飞行汽车，广州低空经济新添「未来独角兽」",src:"深圳商报",time:"12-19",hot:66,
-    desc:"广州从造汽车到造飞行汽车，低空经济新添「未来独角兽」，飞行汽车量产提速。",
-    tags:["广州","飞行汽车","未来独角兽"],url:"https://www.sfccn.com/2026/12-19/xMMDE0NzNfMjM0NDMxMQ.html"},
   // GitHub 热门
-  {id:18,ind:"gh",type:"github",aud:"toB",title:"GitHub 日报（12-25）：demolab、agent-hud-open",src:"Qiita / GitHub",time:"12-25",hot:64,stars:"—",
+  {id:18,ind:"gh",type:"github",aud:"toB",title:"GitHub Trending 榜单（12-26）",src:"GitHub Trending",time:"12-26",hot:66,stars:"—",
+    desc:"GitHub 12-26 Trending 榜单，当天热门开源项目聚焦 AI 与开发者工具。",
+    tags:["Trending","榜单"],url:"https://yidinghuiziyou.com/github/trending/2026-12-26/"},
+  {id:19,ind:"gh",type:"github",aud:"toB",title:"GitHub 日报（12-25）：demolab、agent-hud-open",src:"Qiita / GitHub",time:"12-25",hot:64,stars:"—",
     desc:"GitHub 日报显示 Gemini 演示集 demolab、25 种以上 HUD 的 agent-hud-open 上榜。",
     tags:["demolab","agent-hud-open","日报"],url:"https://qiita.com/Git_Dayori/items/511953afd6a119522ba6"},
-  {id:19,ind:"gh",type:"github",aud:"toB",title:"GitHub 趋势榜（月度）",src:"GitHub Trends",time:"12-23",hot:64,stars:"—",
-    desc:"GitHub 月度趋势榜，AI Agent 与开发者工具持续领跑涨星榜。",
-    tags:["月度趋势","Agent"],url:"https://www.wuzao.com/projects/trends/monthly/"},
   {id:20,ind:"gh",type:"github",aud:"toB",title:"github-hot-hub：GitHub 热门仓库每小时归档",src:"GitHub",time:"长期",hot:64,stars:"—",
     desc:"每小时更新、按天归档 GitHub 热门仓库，适合 To B 团队持续追踪开源热点。",
     tags:["归档","追踪"],url:"https://github.com/SnailDev/github-hot-hub"},
@@ -299,11 +299,11 @@ const POLICY = [
   {t:"广东省交通运输厅：推动「人工智能」赋能机动车驾驶培训",src:"广东省交通运输厅",time:"12-23",tag:"AI",url:"https://td.gd.gov.cn/gkmlpt/content/5/5008/post_5008085.html"},
 ];
 const TENDER = [
-  {t:"广州市医疗保险服务中心城乡居民大病医疗保险项目",src:"中国政府采购网",time:"12-04",amount:"招标公告",url:"http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261204_27822462.htm"},
-  {t:"城维计划—广州市重点城市出入口绿化景观养护",src:"广东省政府采购网",time:"12-23",amount:"竞争性磋商",url:"https://gdgpo.czt.gd.gov.cn/maincms-web/noticeGd?type=notice&id=37237790-d995-41b6-aafa-b0a998847636"},
+  {t:"朱村街配套基础设施建设项目",src:"广州公共资源交易中心",time:"12-26",amount:"招标公告",url:"http://www.gzebpubservice.cn/jyfw/002001/002001001/20261226/81fe4607-6491-4060-80e2-4d5740135f9e.html"},
+  {t:"杨箕东小区风貌品质提升工程",src:"中国政府采购网",time:"12-25",amount:"竞争性磋商",url:"http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/202612/t20261225_27947077.htm"},
   {t:"联和街综合养老服务中心及社区颐康服务站（第二次）",src:"中国政府采购网",time:"12-17",amount:"竞争性磋商",url:"http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/202612/t20261217_27902642.htm"},
+  {t:"城维计划—广州市重点城市出入口绿化景观养护",src:"广东省政府采购网",time:"12-23",amount:"竞争性磋商",url:"https://gdgpo.czt.gd.gov.cn/maincms-web/noticeGd?type=notice&id=37237790-d995-41b6-aafa-b0a998847636"},
   {t:"BRT 站台小卷闸门配件采购项目",src:"广州公交集团",time:"12-25",amount:"询比公告",url:"https://www.gzbus.com/zxgg/info.aspx?itemid=9329"},
-  {t:"广州市花都区交通运输局 2026-2028 年项目公证服务框架招标",src:"广州公共资源交易中心",time:"12-23",amount:"招标公告",url:"http://www.gzebpubservice.cn/jyfw/002001/002001001/20261223/0c8c2267-7753-492a-ac2b-8123497ffc75.html"},
 ];
 const INDUSTRIES = [
   {key:"ai",name:"AI",color:"#0a84ff"},
@@ -360,10 +360,10 @@ function renderFeed(){
   const list=feedList();
   const hero=`
     <div class="hero">
-      <span class="kicker">● 今日头条 · AI</span>
-      <h1>广东：2028 年底规上工业企业 AI 全覆盖</h1>
-      <div class="lead">广东提出到 2028 年底规上工业企业实现 AI 应用全覆盖。</div>
-      <div class="hmeta"><span><b>来源</b> 广东省政府</span><span><b>关注度</b> 86</span><span><b>时效</b> 近1天</span></div>
+      <span class="kicker">● 今日头条 · 低空经济</span>
+      <h1>广州低空安全创新港起势</h1>
+      <div class="lead">广州天河打造低空安全创新港，联合各方发布全新安保体系。</div>
+      <div class="hmeta"><span><b>来源</b> 21世纪经济报道</span><span><b>关注度</b> 84</span><span><b>时效</b> 近1天</span></div>
     </div>
     <div class="stats">
       <div class="stat c1"><div class="k">今日资讯</div><div class="v">${DATA.length}</div><div class="d">近3天 · 7大行业</div></div>
