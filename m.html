@@ -225,66 +225,66 @@
 <script>
 const DATA = [
   // AI
-  {id:1,ind:"ai",type:"product",aud:"toB",title:"英伟达研发 2 万亿参数旗舰 Nemotron 模型，预计 2027 年发布",src:"凤凰科技",time:"01-01",hot:80,
+  {id:1,ind:"ai",type:"product",aud:"toB",title:"马斯克 11 天 22 万张 GB300 训出 Grok 5",src:"36氪",time:"01-02",hot:88,
+    desc:"马斯克 11 天 22 万张 GB300 训出 Grok 5，跨年夜终结硅谷御三家格局。",
+    tags:["Grok 5","22万GB300","马斯克"],url:"https://eu.36kr.com/zh/p/4136868679673609"},
+  {id:2,ind:"ai",type:"product",aud:"toB",title:"Grok 5 模型上线，第三代擎天柱机器人发布",src:"网易",time:"01-02",hot:80,
+    desc:"Grok 5 模型上线，特斯拉第三代擎天柱机器人发布，AI 与具身智能同步提速。",
+    tags:["Grok 5","擎天柱三代","具身智能"],url:"https://www.163.com/dy/article/LFJKEL87051196HN.html"},
+  {id:3,ind:"ai",type:"product",aud:"toB",title:"Arcee AI 发布 4260 亿/2060 亿参数开放权重模型",src:"Jemin",time:"01-02",hot:72,
+    desc:"Arcee AI 发布 4260 亿、2060 亿参数开放权重模型，开源大模型再添新军。",
+    tags:["Arcee","4260亿","开放权重"],url:"https://www.jemin.com/news/articleView.html?idxno=856826"},
+  {id:4,ind:"ai",type:"product",aud:"toB",title:"英伟达研发 2 万亿参数旗舰 Nemotron 模型，预计 2027 年发布",src:"凤凰科技",time:"01-01",hot:74,
     desc:"英伟达研究员透露正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布。",
     tags:["英伟达","Nemotron","2万亿参数"],url:"https://tech.ifeng.com/c/8zETNRwyttp"},
-  {id:2,ind:"ai",type:"product",aud:"toB",title:"智谱盘中跌超 15%，传 3 万亿参数新旗舰延至春节",src:"搜狐",time:"01-01",hot:74,
-    desc:"智谱盘中跌超 15%，传 3 万亿参数新旗舰因算力与具身数据延至春节。",
-    tags:["智谱","3万亿","延至春节"],url:"https://m.sohu.com/a/1121019481_122014422"},
-  {id:3,ind:"ai",type:"policy",aud:"toG",title:"《广州市人工智能发展促进条例》2027 年元旦施行",src:"广州人大",time:"12-31",hot:84,
-    desc:"为 AI 立法！《广州市人工智能发展促进条例》2027 年元旦正式施行，给政策、给清单、给场景。",
-    tags:["广州","AI条例","元旦施行"],url:"https://www.gzrd.gov.cn/tszs/202612/t20261231_91255997.html"},
-  {id:4,ind:"ai",type:"policy",aud:"toG",title:"广州 AI 立法：算力券、词元券、4 个城市级算力枢纽",src:"广东政法",time:"12-27",hot:78,
-    desc:"广州为 AI 立法，加快出台算力券、词元券，谋划打造 4 个城市级算力枢纽。",
-    tags:["广州","算力券","词元券"],url:"https://www.gdzf.org.cn/zwgd/content/post_209022.html"},
   // 新能源车
-  {id:5,ind:"nev",type:"market",aud:"toB",title:"华泰证券：2027 年国内新能源乘用车渗透率将达 70%",src:"东方财富 / 华泰",time:"01-01",hot:76,
+  {id:5,ind:"nev",type:"market",aud:"toB",title:"华泰证券：2027 年国内新能源乘用车渗透率将达 70%",src:"东方财富 / 华泰",time:"01-01",hot:74,
     desc:"华泰证券预计 2027 年国内新能源乘用车渗透率将达 70%，电动化持续提速。",
     tags:["华泰","渗透率70%","2027"],url:"https://fund.eastmoney.com/a/202612313968663089.html"},
-  {id:6,ind:"nev",type:"market",aud:"toB",title:"锂电 2027 年度策略：增长驱动多元化，低位布局静待修复",src:"搜狐 / 投研",time:"01-01",hot:70,
+  {id:6,ind:"nev",type:"market",aud:"toB",title:"锂电 2027 年度策略：增长驱动多元化，低位布局静待修复",src:"搜狐 / 投研",time:"01-01",hot:68,
     desc:"锂电 2027 年度策略：增长驱动多元化，低位布局静待修复。",
     tags:["锂电","2027策略","多元化"],url:"https://www.sohu.com/a/1114585102_122014422"},
-  {id:7,ind:"nev",type:"market",aud:"toB",title:"2026 年全球电动车销量预计同增 6%，动力电池同增 20%+",src:"东方财富 / 研报",time:"12-31",hot:68,
+  {id:7,ind:"nev",type:"market",aud:"toB",title:"2026 年全球电动车销量预计同增 6%，动力电池同增 20%+",src:"东方财富 / 研报",time:"12-31",hot:66,
     desc:"2026 年全球电动车销量预计同增 6%，考虑带电量提升，动力电池预计同增 20%+。",
     tags:["全球销量","+6%","动力电池+20%"],url:"https://pdf.dfcfw.com/pdf/H3_AP202607141826966977_1.pdf"},
   // 脑机接口
-  {id:8,ind:"bci",type:"research",aud:"toG",title:"脑机接口这门生意，接通了没？｜预见 2027 新动能",src:"网易",time:"01-01",hot:74,
-    desc:"脑机接口这门生意「接通」了没？预见 2027 新动能，脑机商业化路径渐清晰。",
-    tags:["脑机","生意","2027新动能"],url:"https://m.163.com/dy/article/LFDUEG5405198CJN.html"},
-  {id:9,ind:"bci",type:"policy",aud:"toG",title:"港股脑机概念领涨，《脑机接口医疗器械「聚智行动」方案》审议通过",src:"今日头条",time:"01-01",hot:72,
+  {id:8,ind:"bci",type:"research",aud:"toG",title:"一张处方的「破冰之旅」——脑机接口商业化探路记",src:"经济日报",time:"01-01",hot:72,
+    desc:"一张处方的「破冰之旅」，十五五开局之年脑机接口商业化探路记。",
+    tags:["脑机","商业化","破冰"],url:"http://www.jingjiribao.cn/static/detail.jsp?id=712543"},
+  {id:9,ind:"bci",type:"policy",aud:"toG",title:"港股脑机概念领涨，《脑机接口医疗器械「聚智行动」方案》审议通过",src:"今日头条",time:"01-01",hot:70,
     desc:"港股脑机接口概念领涨，《脑机接口医疗器械创新高质量发展「聚智行动」方案》审议通过。",
     tags:["脑机","聚智行动","港股"],url:"https://www.toutiao.com/article/7724625291234083354/"},
-  {id:10,ind:"bci",type:"research",aud:"toG",title:"新华社四大财经媒体：「十五五」开局脑机接口商业化探路记",src:"新华网",time:"12-31",hot:76,
-    desc:"新华社旗下四大财经媒体聚焦「十五五」开局脑机接口商业化探路，产业化路径清晰。",
-    tags:["脑机","商业化","探路记"],url:"http://www.news.cn/20261231/048d95b5a39b408bb93accd781492c29/c.html"},
+  {id:10,ind:"bci",type:"research",aud:"toG",title:"脑机接口这门生意，接通了没？｜预见 2027 新动能",src:"网易",time:"01-01",hot:72,
+    desc:"脑机接口这门生意「接通」了没？预见 2027 新动能，脑机商业化路径渐清晰。",
+    tags:["脑机","生意","2027新动能"],url:"https://m.163.com/dy/article/LFDUEG5405198CJN.html"},
   // 商业航天
-  {id:11,ind:"aero",type:"market",aud:"toG",title:"四家公司入围！商业航天，新信号",src:"上海证券报",time:"01-01",hot:74,
+  {id:11,ind:"aero",type:"market",aud:"toG",title:"四家公司入围！商业航天，新信号",src:"上海证券报",time:"01-01",hot:72,
     desc:"四家公司入围，商业航天释放新信号，头部企业格局渐明。",
     tags:["商业航天","四公司","入围"],url:"https://m.cnstock.com/commonDetail/726782"},
-  {id:12,ind:"aero",type:"market",aud:"toB",title:"百强集结、箭星协同！2027 北京国际商业航天展",src:"中国日报",time:"01-01",hot:70,
+  {id:12,ind:"aero",type:"market",aud:"toB",title:"百强集结、箭星协同！2027 北京国际商业航天展",src:"百家号 / 中国日报",time:"01-01",hot:68,
     desc:"百强集结、箭星协同，2027 北京国际商业航天展头部企业阵容抢先看。",
-    tags:["北京航天展","百强","箭星协同"],url:"http://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/6ldgif/stories/WS6b322530e4b0e14252fd3b89.html"},
+    tags:["北京航天展","百强","箭星协同"],url:"https://baijiahao.baidu.com/s?id=1885811388522309338"},
   // 智能船舶
-  {id:13,ind:"ship",type:"product",aud:"toB",title:"自主航行实验工程船「江南 160」轮航行测试",src:"中国海事局",time:"12-30",hot:68,
+  {id:13,ind:"ship",type:"policy",aud:"toB",title:"青岛引航站参与起草的两项船舶智能航行行业标准发布",src:"人民周刊",time:"01-01",hot:66,
+    desc:"青岛引航站参与起草的两项船舶智能航行行业标准发布，智能航行规范化推进。",
+    tags:["青岛","智能航行","行业标准"],url:"https://www.peopleweekly.cn/html/2026/jizhezaixian_1211/283575.html"},
+  {id:14,ind:"ship",type:"product",aud:"toB",title:"自主航行实验工程船「江南 160」轮航行测试",src:"中国海事局",time:"12-30",hot:64,
     desc:"自主航行实验工程船「江南 160」轮开展航行测试，自主船舶实船验证推进。",
     tags:["江南160","自主航行","测试"],url:"https://www.msa.gov.cn/msacncms_wap/pages/content.jhtml?articleId=b70706b36ccd4d628059c4840b3ccd01"},
-  {id:14,ind:"ship",type:"policy",aud:"toB",title:"IMO 通过全球首个自主船舶规则（MASS Code）",src:"IMO",time:"12-30",hot:78,
-    desc:"国际海事组织通过全球首个自主船舶规则（MASS Code），智能船舶迈入规则化时代。",
-    tags:["IMO","MASS Code","自主船舶"],url:"https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-adopts-MASS-Code.aspx"},
   // 低空经济
-  {id:15,ind:"low",type:"policy",aud:"toG",title:"天河区出台「低空经济 11 条」，最高补贴 2000 万元",src:"广东省政府 / 天河区",time:"01-01",hot:86,
-    desc:"广州天河区出台「低空经济 11 条」，最高补贴 2000 万元，低空与航空航天产业加速。",
-    tags:["天河","低空11条","补贴2000万"],url:"http://www.gd.gov.cn/gdywdt/zwzt/dkjj/cylbj/content/mpost_4788239.html"},
-  {id:16,ind:"low",type:"policy",aud:"toG",title:"天河区《低空经济与航空航天高质量发展若干政策措施》发布",src:"广州市天河区政府",time:"01-01",hot:72,
+  {id:15,ind:"low",type:"policy",aud:"toG",title:"孵化现象级低空产品！天河「低空经济 11 条」最高补贴 2000 万",src:"广州市政府",time:"01-01",hot:80,
+    desc:"广州天河区「低空经济 11 条」孵化现象级低空产品，最高补贴 2000 万元。",
+    tags:["天河","低空11条","现象级"],url:"https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/mpost_10573383.html"},
+  {id:16,ind:"low",type:"policy",aud:"toG",title:"天河区《低空经济与航空航天高质量发展若干政策措施》发布",src:"广州市天河区政府",time:"01-01",hot:70,
     desc:"天河区发布《低空经济与航空航天高质量发展若干政策措施》，政策原文公布。",
     tags:["天河","低空航空航天","政策措施"],url:"http://www.thnet.gov.cn/jjjc/xxgk/gzdt/content/post_10570791.html"},
-  {id:17,ind:"low",type:"product",aud:"toG",title:"天河「天空之城」，正在加速中",src:"广州天河",time:"12-30",hot:68,
+  {id:17,ind:"low",type:"product",aud:"toG",title:"天河「天空之城」，正在加速中",src:"广州天河",time:"12-30",hot:66,
     desc:"天河「天空之城」正在加速，低空经济应用场景与产业集聚齐头并进。",
     tags:["天河","天空之城","低空"],url:"https://mp.weixin.qq.com/s/IqNharZZhlQppgeynskjkA"},
   // GitHub 热门
-  {id:18,ind:"gh",type:"github",aud:"toB",title:"GitHub 日报（01-01）：gridcraft、cursor/plugins +2,121",src:"Qiita / GitHub",time:"01-01",hot:64,stars:"—",
-    desc:"GitHub 日报显示 MCP 表格 gridcraft、cursor/plugins 以 +2,121 星上榜。",
-    tags:["gridcraft","cursor/plugins","日报"],url:"https://qiita.com/Git_Dayori/items/185cc5edab1c466632a2"},
+  {id:18,ind:"gh",type:"github",aud:"toB",title:"GitHub 日报（01-02）：quiet-md 上榜",src:"Qiita / GitHub",time:"01-02",hot:64,stars:"—",
+    desc:"GitHub 日报显示 GPUI 本地笔记 quiet-md 上榜，常连更替 8 件为直近号最多。",
+    tags:["quiet-md","日报"],url:"https://qiita.com/Git_Dayori/items/9a5eabd86589d66a0210"},
   {id:19,ind:"gh",type:"github",aud:"toB",title:"GitHub 日榜趋势速报（01-01）",src:"GitHub Trending",time:"01-01",hot:64,stars:"—",
     desc:"GitHub 日榜趋势集中在 AI Agent、开源模型与开发者工具。",
     tags:["Trending","Agent"],url:"https://www.cnblogs.com/wflynn/p/24137134"},
@@ -293,17 +293,17 @@ const DATA = [
     tags:["归档","追踪"],url:"https://github.com/SnailDev/github-hot-hub"},
 ];
 const POLICY = [
+  {t:"广东省国家数字经济创新发展试验区建设方案（2025—2027 年）",src:"广东省政府",time:"01-01",tag:"AI",url:"http://www.gd.gov.cn/zwgk/gongbao/2025/31/content/mpost_4802637.html"},
   {t:"天河区出台「低空经济 11 条」，最高补贴 2000 万元",src:"广州市天河区政府",time:"01-01",tag:"低空",url:"http://www.gd.gov.cn/gdywdt/zwzt/dkjj/cylbj/content/mpost_4788239.html"},
   {t:"天河区《低空经济与航空航天高质量发展若干政策措施》发布",src:"广州市天河区政府",time:"01-01",tag:"低空",url:"http://www.thnet.gov.cn/jjjc/xxgk/gzdt/content/post_10570791.html"},
   {t:"《广州市人工智能发展促进条例》2027 年元旦施行",src:"广州市人大",time:"12-31",tag:"AI",url:"https://www.gzrd.gov.cn/tszs/202612/t20261231_91255997.html"},
-  {t:"广东：到 2028 年底规上工业企业实现 AI 应用全覆盖",src:"广东省政府",time:"12-24",tag:"AI",url:"https://www.gd.gov.cn/gdywdt/zwzt/kjzlzq/cy/content/post_5009366.html"},
 ];
 const TENDER = [
+  {t:"广州市珠江堤岸防护工程维修养护项目（2027 年度）",src:"广东省政府采购网",time:"01-02",amount:"招标公告",url:"https://gdgpo.czt.gd.gov.cn/maincms-web/articleGd?type=article&id=d32fa47d-84cf-4ad9-b333-57e0bfc69828"},
+  {t:"广东省奥林匹克体育中心游泳馆救生及后勤服务",src:"中国政府采购网",time:"12-31",amount:"招标公告",url:"https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261231_27983009.htm"},
   {t:"广州供电局 2027 年综合后勤服务项目",src:"南方电网招投标",time:"01-01",amount:"招标公告",url:"http://www.bidding.csg.cn/zbgg/1200448362.jhtml"},
   {t:"海珠区江海街综合养老服务中心运营（2027-2029）",src:"广州市海珠区政府",time:"01-01",amount:"招标公告",url:"https://www.haizhu.gov.cn/gzhzjhj/gkmlpt/content/11/11174/post_11174765.html"},
   {t:"广州市白云区「广东优品购」汽车促消费审核服务委托",src:"广州市白云区政府",time:"12-31",amount:"委托公告",url:"https://www.by.gov.cn/gzbytz/gkmlpt/content/11/11171/post_11171577.html"},
-  {t:"广州中医药大学第三附属医院中药配方颗粒供应（二次）",src:"广中医三院",time:"12-31",amount:"招标公告",url:"http://www.gzhtcm3.com/info/1064/8392.htm"},
-  {t:"广州市荔湾区冲口街道办事处 2027-2028 年劳保用品采购",src:"广州市荔湾区政府",time:"12-30",amount:"询比公告",url:"https://www.lw.gov.cn/ywdt/cgxx/content/post_11169391.html"},
 ];
 const INDUSTRIES = [
   {key:"ai",name:"AI",color:"#0a84ff"},
@@ -360,10 +360,10 @@ function renderFeed(){
   const list=feedList();
   const hero=`
     <div class="hero">
-      <span class="kicker">● 今日头条 · 低空经济</span>
-      <h1>天河区出台「低空经济 11 条」</h1>
-      <div class="lead">广州天河区出台低空经济 11 条，最高补贴 2000 万元。</div>
-      <div class="hmeta"><span><b>来源</b> 天河区政府</span><span><b>关注度</b> 86</span><span><b>时效</b> 今日</span></div>
+      <span class="kicker">● 今日头条 · AI</span>
+      <h1>马斯克 11 天 22 万张 GB300 训出 Grok 5</h1>
+      <div class="lead">马斯克 11 天 22 万张 GB300 训出 Grok 5，终结硅谷御三家格局。</div>
+      <div class="hmeta"><span><b>来源</b> 36氪</span><span><b>关注度</b> 88</span><span><b>时效</b> 今日</span></div>
     </div>
     <div class="stats">
       <div class="stat c1"><div class="k">今日资讯</div><div class="v">${DATA.length}</div><div class="d">近3天 · 7大行业</div></div>
